@@ -46,7 +46,7 @@ function priceLabel(p) {
   if(p.referenceOnly)return "Design reference";
   if(!p.pricing)return "Price on request";
   const r=p.pricing;
-  return r.bulkUnitPrice!=null ? money(r.unitPrice)+" / 1–9 · "+money(r.bulkUnitPrice)+" / 10+" : (p.category==="Fragrance"?"Reference ":"")+money(r.unitPrice)+" each";
+  return r.bulkUnitPrice!=null ? money(r.unitPrice)+" / 1–9 · "+money(r.bulkUnitPrice)+" / 10+" : money(r.unitPrice)+" each";
 }
 function card(p) {
   return '<article class="card'+(p.category==='Fragrance'?' fragrance-card':'')+'"><button data-open="' + p.id + '" aria-label="Inspect ' + p.name + '"><span class="card-img"><span class="card-no">' + (p.referenceOnly?"DESIGN REFERENCE":p.arrival?"NEW / STUDIO EDIT":"STUDIO EDIT") + '</span>' + thumb(p,true) + '<span class="card-plus" aria-hidden="true">+</span></span><span class="card-caption"><span class="card-title">' + p.name + '</span><span class="card-category">' + p.family + '</span></span><span class="card-finish"><i class="swatch" style="background:' + p.swatch + '"></i>' + p.color + '</span><span class="card-price">' + priceLabel(p) + '</span></button></article>';
@@ -93,7 +93,7 @@ function productTier() {
   const n = get("#pd-qty").value;
   const price=selected && units(n) ? unitPrice(selected,Number(n)) : null;
   get("#pd-price").textContent=selected ? priceLabel(selected) : "";
-  get("#pd-price-note").textContent=selected?.category==="Fragrance" && selected.pricing ? "USD reference price · final quote available on request." : selected?.pricing?.basis==="midpoint" ? "Estimated price · final quote available on request." : selected?.pricing ? "USD per piece · quantity pricing applies to each style and color." : "";
+  get("#pd-price-note").textContent=selected?.category==="Fragrance" && selected.pricing ? "USD per piece · final quote available on request." : selected?.pricing?.basis==="midpoint" ? "Estimated price · final quote available on request." : selected?.pricing ? "USD per piece · quantity pricing applies to each style and color." : "";
   get("#pd-quote").textContent=price!=null ? money(price)+" each · "+money(Math.round(price*Number(n)*100)/100)+" for "+Number(n)+" units" : "";
   get("#pd-tier").textContent = units(n) ? tier(Number(n)) + " · " + Number(n) + " requested units" : "Enter a whole number from 1 to 99,999.";
 }
@@ -147,7 +147,7 @@ function exportCSV(isOrder) {
   if(!items.length){toast("No goods to export.");return;}
   const header=["Item number","Name","Department","Category","Style","Finish","Status","Source photo","Currency","Unit price 1–9","Unit price 10+","Pricing basis"];
   if(isOrder)header.push("Requested units","Applied unit price","Line amount");
-  const rows=items.map(p=>{const row=[p.ref,p.name,p.department==="unisex"?"Unisex":p.department==="women"?"Women":p.department==="men"?"Men":"Kids",p.category,p.family,p.color,p.referenceOnly?"Design reference":"Availability unconfirmed",p.sourceName,p.pricing?.currency||"",p.pricing?.unitPrice??"",p.pricing?.bulkUnitPrice??"",p.pricing?.basis|| (p.pricing?"Supplied quantity pricing":"Price on request")]; if(isOrder)row.push(order[p.id],unitPrice(p,order[p.id])??"",unitPrice(p,order[p.id])!=null?Math.round(unitPrice(p,order[p.id])*order[p.id]*100)/100:"");return row;});
+  const rows=items.map(p=>{const row=[p.ref,p.name,p.department==="unisex"?"Unisex":p.department==="women"?"Women":p.department==="men"?"Men":"Kids",p.category,p.family,p.color,p.referenceOnly?"Design reference":"Availability unconfirmed",p.sourceName,p.pricing?.currency||"",p.pricing?.unitPrice??"",p.pricing?.bulkUnitPrice??"",(p.category==="Fragrance" && p.pricing?"Listed price":p.pricing?.basis)|| (p.pricing?"Supplied quantity pricing":"Price on request")]; if(isOrder)row.push(order[p.id],unitPrice(p,order[p.id])??"",unitPrice(p,order[p.id])!=null?Math.round(unitPrice(p,order[p.id])*order[p.id]*100)/100:"");return row;});
   const csv=[header,...rows].map(row=>row.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(",")).join("\r\n");
   const url=URL.createObjectURL(new Blob(["\uFEFF",csv],{type:"text/csv;charset=utf-8"}));
   const link=document.createElement("a");

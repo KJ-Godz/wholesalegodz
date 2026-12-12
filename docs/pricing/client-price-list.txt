@@ -118,7 +118,7 @@ WG-167 | Gucci Bamboo Eau de Parfum | 75 mL | $160.00 | $160.00 (same price) | I
 WG-168 | Yves Saint Laurent Libre Eau de Parfum | 90 mL | $165.00 | $165.00 (same price) | IMG_3454.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-169 | Yves Saint Laurent Black Opium Eau de Parfum | 90 mL | $165.00 | $165.00 (same price) | IMG_3454.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-170 | Yves Saint Laurent Mon Paris Eau de Parfum | 90 mL | $162.00 | $162.00 (same price) | IMG_3456.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
-WG-171 | Yves Saint Laurent Black Opium — Variant Reference | 90 mL | $174.00 | $174.00 (same price) | IMG_3456.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+WG-171 | Yves Saint Laurent Black Opium — Variant Unconfirmed | 90 mL | $174.00 | $174.00 (same price) | IMG_3456.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
 WG-172 | Versace Bright Crystal Eau de Toilette | 90 mL | $110.00 | $110.00 (same price) | IMG_3457.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-173 | Chanel Gabrielle Eau de Parfum | 100 mL | $185.00 | $185.00 (same price) | IMG_3458.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-174 | Chanel Paris–Paris Eau de Toilette | 125 mL | $172.00 | $172.00 (same price) | IMG_3458.png | Matching listed size retail reference checked December 12, 2026. Provisional website price; no bulk discount supplied.
@@ -127,7 +127,7 @@ WG-176 | Chanel Coco Eau de Parfum | 100 mL | $185.00 | $185.00 (same price) | I
 WG-177 | Chanel Coco Mademoiselle Eau de Parfum | 100 mL | $185.00 | $185.00 (same price) | IMG_3460.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-178 | Chanel N°5 Eau de Parfum | 100 mL | $190.00 | $190.00 (same price) | IMG_3460.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-179 | Chanel Chance Eau de Toilette | 100 mL | $145.00 | $145.00 (same price) | IMG_3462.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
-WG-180 | Chanel Chance — Variant Reference | Size to confirm | $145.00 | $145.00 (same price) | IMG_3462.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+WG-180 | Chanel Chance — Variant Unconfirmed | Size to confirm | $145.00 | $145.00 (same price) | IMG_3462.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
 WG-181 | Chanel Chance Eau Tendre | 100 mL | $145.00 | $145.00 (same price) | IMG_3463.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-182 | Chanel N°19 — Concentration Unconfirmed | 100 mL | $165.00 | $165.00 (same price) | IMG_3463.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
 WG-183 | Parfums de Marly Kalan Eau de Parfum | 125 mL | $400.00 | $400.00 (same price) | https://us.parfums-de-marly.com/products/kalan.js | Official manufacturer USD reference, exact 125 mL / 125ml variant checked December 12, 2026. Provisional website price; no bulk discount supplied.
@@ -197,8 +197,8 @@ WG-251 | Bond No. 9 TriBeCa Eau de Parfum | 100 mL | $450.00 | $450.00 (same pri
 WG-252 | Le Labo Santal 33 Eau de Parfum | 100 mL | $348.00 | $348.00 (same price) | IMG_3503.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-253 | Byredo Mojave Ghost Eau de Parfum | 100 mL | $330.00 | $330.00 (same price) | IMG_3503.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-254 | Byredo Rose of No Man’s Land Eau de Parfum | 100 mL | $330.00 | $330.00 (same price) | IMG_3503.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
-WG-255 | Maison Margiela Replica — A201 Reference | 100 mL | $170.00 | $170.00 (same price) | IMG_3504.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
-WG-256 | Maison Margiela Replica — A202 Reference | 100 mL | $170.00 | $170.00 (same price) | IMG_3504.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+WG-255 | Maison Margiela Replica — A201 | 100 mL | $170.00 | $170.00 (same price) | IMG_3504.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+WG-256 | Maison Margiela Replica — A202 | 100 mL | $170.00 | $170.00 (same price) | IMG_3504.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
 WG-257 | Giardini di Toscana Colonia Nobile Eau de Parfum | 100 mL | $157.19 | $157.19 (same price) | IMG_3504.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-258 | Dolce & Gabbana Light Blue — Concentration Unconfirmed | Size to confirm | $130.00 | $130.00 (same price) | IMG_3505.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-259 | Rabanne Pure XS for Her Eau de Parfum | 80 mL | $73.52 | $73.52 (same price) | IMG_3508.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
@@ -216,8 +216,8 @@ WG-274 | Jean Paul Gaultier La Belle Fleur Terrible Eau de Parfum | 100 mL | $12
 WG-275 | Yves Saint Laurent Libre Le Parfum | 90 mL | $205.00 | $205.00 (same price) | IMG_3523.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-277 | Louis Vuitton Moon Tale | Size to confirm | $360.00 | $360.00 (same price) | IMG_3518.png | Supplied price is From $360; used as a provisional starting amount. Size requires confirmation.
 WG-278 | Louis Vuitton Ink Mark | Size to confirm | $360.00 | $360.00 (same price) | IMG_3518.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
-WG-280 | Jimmy Choo I Want Choo Forever — Reference | Size to confirm | $130.00 | $130.00 (same price) | IMG_3519.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
-WG-281 | Jimmy Choo Fragrance Reference — A263 | Size to confirm | $125.00 | $125.00 (same price) | IMG_3520.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+WG-280 | Jimmy Choo I Want Choo Forever | Size to confirm | $130.00 | $130.00 (same price) | IMG_3519.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
+WG-281 | Jimmy Choo Fragrance — A263 | Size to confirm | $125.00 | $125.00 (same price) | IMG_3520.png | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
 WG-282 | Bond No. 9 Greenwich Village Eau de Parfum | 100 mL | $470.00 | $470.00 (same price) | IMG_3520.png | Supplied retail reference; provisional website price for client review. No bulk discount supplied.
 WG-283 | Louis Vuitton Attrape-Rêves Eau de Parfum | 100 mL | $360.00 | $360.00 (same price) | IMG_3520.png | Official Louis Vuitton US 100 mL SKU LP0479 checked December 12, 2026. Provisional website price; no bulk discount supplied.
 WG-284 | Kilian Black Phantom Memento Mori Eau de Parfum | 50 mL | $305.00 | $305.00 (same price) | IMG_3521.png | Official US fragrance page lists $305 for the standard fragrance. Provisional reference price for pictured 50 mL bottle; exact SKU size matching requires confirmation. No bulk discount supplied.
@@ -315,15 +315,15 @@ WG-096 | Vertical Logo Hoodie | Navy
 WG-097 | Vertical Logo Hoodie | Ivory
 WG-166 | Gucci Guilty — Concentration Unconfirmed | 90 mL
 WG-202 | Dior Four-Piece Fragrance Gift Set | Size to confirm
-WG-213 | Xerjoff 17/17 — Edition Reference | Size to confirm
+WG-213 | Xerjoff 17/17 — Edition Unconfirmed | Size to confirm
 WG-230 | Carolina Herrera Good Girl White Edition | Size to confirm
-WG-236 | Ex Nihilo Fragrance Reference — A178 | Size to confirm
+WG-236 | Ex Nihilo Fragrance — A178 | Size to confirm
 WG-240 | Mugler Angel Eau Croisière | Size to confirm
-WG-264 | Unknown Brand Candy Noir — Reference | Size to confirm
+WG-264 | Unknown Brand Candy Noir | Size to confirm
 WG-266 | Chanel Six-Piece Fragrance Set | Size to confirm
-WG-270 | Rabanne Fame — Edition Reference | 80 mL
-WG-271 | Carolina Herrera Good Girl — Special Edition Reference | 80 mL
+WG-270 | Rabanne Fame — Edition Unconfirmed | 80 mL
+WG-271 | Carolina Herrera Good Girl — Special Edition Unconfirmed | 80 mL
 WG-276 | Louis Vuitton Rain Tea | 100 mL
-WG-279 | Kayali 81 — Fragrance Reference | Size to confirm
+WG-279 | Kayali 81 — Fragrance | Size to confirm
 
 Coverage: 208 priced records; 76 unpriced records (including design references).

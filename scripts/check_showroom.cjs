@@ -73,7 +73,7 @@ assert.equal(fragrances.find(p=>p.id==='fragrance-a117').department,'kids');
 const ft=setup();await ft.ready();ft.click('[data-filter="Fragrance"]');assert.equal(ft.q('#match-count').textContent,'143 PIECES');
 ft.click('[data-family="Fragrances"]');assert.equal(ft.q('#match-count').textContent,fragrances.filter(p=>p.family==='Fragrances').length+' PIECES');ft.click('[data-filter="Fragrance"]');
 ft.click('[data-open="fragrance-a4"]');assert(ft.q('#pd-category').textContent.includes('UNISEX'));assert(ft.q('#pd-ref').textContent.includes('A4'));
-assert(ft.q('#pd-price-note').textContent.includes('reference price'));
+assert(ft.q('#pd-price-note').textContent.includes('USD per piece'));
 ft.q('#pd-qty').value=2;ft.q('#pd-qty').dispatchEvent(new ft.w.Event('input',{bubbles:true}));assert(ft.q('#pd-quote').textContent.includes('$720.00'));
 ft.click('[data-action="alternate"]');assert(ft.q('#pd-photo').src.endsWith('IMG_3435.png'));ft.click('#product-dialog .close');
 ft.click('[data-action="search"]');ft.q('#search-input').value='A261';ft.q('#search-input').dispatchEvent(new ft.w.Event('input'));assert.equal(ft.q('#search-matches').querySelectorAll('[data-open]').length,1);
