@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "fragrance-a4",
+    "source": "IMG_3435.png",
+    "asset": "assets/catalog/studio/fragrance-a4.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Edit target: supplied screenshot. Create ONE premium studio catalog photograph of ONLY the LEFT bottle, Maison Francis Kurkdjian Baccarat Rouge 540 eau de parfum (A4). Preserve its square clear glass bottle, pale gold liquid, wide gold cap, red label and visible brand/product lettering exactly. Remove all phone/browser/chat UI, bookmark badge, captions and every other product. Single upright front-facing bottle centered, fully visible with generous margins on warm ivory seamless background #f4f1e9, soft subtle shadow, restrained luxury textile-catalog-compatible lighting. Portrait 3:4 composition matching an ecommerce product card. No added packaging, props, text overlays or redesign. Faithful supplier-reference studio edit; no invented extra bottle details."
+  },
+  {
+    "id": "fragrance-a5",
+    "source": "IMG_3435.png",
+    "asset": "assets/catalog/studio/fragrance-a5.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A5 — Maison Francis Kurkdjian Grand Soir Eau de Parfum. Specific location and visual identification: right square amber bottle with gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a15",
+    "source": "IMG_3436.png",
+    "asset": "assets/catalog/studio/fragrance-a15.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A15 — Louis Vuitton California Dream. Specific location and visual identification: right pink-and-blue gradient bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a16",
+    "source": "IMG_3436.png",
+    "asset": "assets/catalog/studio/fragrance-a16.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A16 — Louis Vuitton Afternoon Swim. Specific location and visual identification: left turquoise blue bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a28",
+    "source": "IMG_3519.png",
+    "asset": "assets/catalog/studio/fragrance-a28.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A28/A261 — Burberry Her Elixir de Parfum. Specific location and visual identification: middle pale pink Her Elixir bottle; use the pictured fragrance, not adjacent Kayali or Jimmy Choo. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a30",
+    "source": "IMG_3441.png",
+    "asset": "assets/catalog/studio/fragrance-a30.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A30 — Creed Aventus for Her. Specific location and visual identification: left clear round bottle with gold accents. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a32",
+    "source": "IMG_3441.png",
+    "asset": "assets/catalog/studio/fragrance-a32.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A32 — Creed Eladaria. Specific location and visual identification: right pink bottle and gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a33",
+    "source": "IMG_3442.png",
+    "asset": "assets/catalog/studio/fragrance-a33.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A33 — Creed Fragaria. Specific location and visual identification: left vivid pink bottle and silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a35",
+    "source": "IMG_3442.png",
+    "asset": "assets/catalog/studio/fragrance-a35.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A35 — Creed Love in White. Specific location and visual identification: right white bottle and silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a43",
+    "source": "IMG_3443.png",
+    "asset": "assets/catalog/studio/fragrance-a43.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A43 — Giorgio Armani My Way Eau de Parfum. Specific location and visual identification: top pink bottle with blue round cap, beside pink My Way box; reconstruct only bottle outline partially clipped by card. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a52",
+    "source": "IMG_3444.png",
+    "asset": "assets/catalog/studio/fragrance-a52.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A52 — Tom Ford Lost Cherry Eau de Parfum. Specific location and visual identification: left dark red square bottle and red cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a53",
+    "source": "IMG_3444.png",
+    "asset": "assets/catalog/studio/fragrance-a53.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A53 — Tom Ford Black Orchid Eau de Parfum. Specific location and visual identification: right black ribbed oval bottle with gold plaque; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a54",
+    "source": "IMG_3445.png",
+    "asset": "assets/catalog/studio/fragrance-a54.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A54 — Tom Ford Soleil Blanc Eau de Parfum. Specific location and visual identification: left white square bottle with gold label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a55",
+    "source": "IMG_3445.png",
+    "asset": "assets/catalog/studio/fragrance-a55.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A55 — Tom Ford Ombré Leather Eau de Parfum. Specific location and visual identification: right matte black cylindrical bottle with black rectangular label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a56",
+    "source": "IMG_3446.png",
+    "asset": "assets/catalog/studio/fragrance-a56.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A56 — Tom Ford Neroli Portofino Eau de Parfum. Specific location and visual identification: left turquoise square bottle with gold label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a57",
+    "source": "IMG_3446.png",
+    "asset": "assets/catalog/studio/fragrance-a57.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A57 — Tom Ford Electric Cherry Eau de Parfum. Specific location and visual identification: right red clear square bottle with pale pink label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a58",
+    "source": "IMG_3447.png",
+    "asset": "assets/catalog/studio/fragrance-a58.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A58 — Tom Ford Tobacco Vanille Eau de Parfum. Specific location and visual identification: left dark brown square bottle with gold label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a59",
+    "source": "IMG_3447.png",
+    "asset": "assets/catalog/studio/fragrance-a59.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A59 — Tom Ford Fabulous Eau de Parfum. Specific location and visual identification: right matte black square bottle with white label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a60",
+    "source": "IMG_3448.png",
+    "asset": "assets/catalog/studio/fragrance-a60.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A60 — Tom Ford Vanilla Sex Eau de Parfum. Specific location and visual identification: left cream translucent square bottle with beige label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a62",
+    "source": "IMG_3448.png",
+    "asset": "assets/catalog/studio/fragrance-a62.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A62 — Tom Ford Bitter Peach Eau de Parfum. Specific location and visual identification: right orange square bottle and cap; supplied range 265–405 depends on size. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a63",
+    "source": "IMG_3449.png",
+    "asset": "assets/catalog/studio/fragrance-a63.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A63 — Tom Ford Oud Wood Eau de Parfum. Specific location and visual identification: single dark grey square bottle with black label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a64",
+    "source": "IMG_3450.png",
+    "asset": "assets/catalog/studio/fragrance-a64.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A64 — Gucci Flora Gorgeous Gardenia Eau de Parfum. Specific location and visual identification: left tall pink bottle with floral label and gold cap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a65",
+    "source": "IMG_3450.png",
+    "asset": "assets/catalog/studio/fragrance-a65.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A65 — Gucci Flora Gorgeous Jasmine Eau de Parfum. Specific location and visual identification: right green bottle with floral label and gold cap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a66",
+    "source": "IMG_3451.png",
+    "asset": "assets/catalog/studio/fragrance-a66.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A66 — Gucci Bloom Eau de Parfum. Specific location and visual identification: middle-left blush pink rectangular bottle and square cap; omit floral box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a67",
+    "source": "IMG_3451.png",
+    "asset": "assets/catalog/studio/fragrance-a67.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A67 — Gucci Guilty — Concentration Unconfirmed. Specific location and visual identification: middle-right gold translucent bottle and round gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a68",
+    "source": "IMG_3452.png",
+    "asset": "assets/catalog/studio/fragrance-a68.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A68 — Gucci Bamboo Eau de Parfum. Specific location and visual identification: single clear faceted oval bottle, pale pink liquid, sculpted silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a72",
+    "source": "IMG_3454.png",
+    "asset": "assets/catalog/studio/fragrance-a72.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A72 — Yves Saint Laurent Libre Eau de Parfum. Specific location and visual identification: left rectangular clear amber bottle with black asymmetric cap and gold YSL wrap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a76",
+    "source": "IMG_3454.png",
+    "asset": "assets/catalog/studio/fragrance-a76.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A76 — Yves Saint Laurent Black Opium Eau de Parfum. Specific location and visual identification: right black glitter rectangular bottle with round pink center label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a77",
+    "source": "IMG_3456.png",
+    "asset": "assets/catalog/studio/fragrance-a77.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A77 — Yves Saint Laurent Mon Paris Eau de Parfum. Specific location and visual identification: left clear pink faceted bottle with black bow. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a78",
+    "source": "IMG_3456.png",
+    "asset": "assets/catalog/studio/fragrance-a78.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A78 — Yves Saint Laurent Black Opium — Variant Reference. Specific location and visual identification: right black glitter bottle with pink circular label; exact supplied catalog variant not confirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a84",
+    "source": "IMG_3457.png",
+    "asset": "assets/catalog/studio/fragrance-a84.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A84 — Versace Bright Crystal Eau de Toilette. Specific location and visual identification: single pink bottle with oversized clear faceted cap; omit pink box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a88",
+    "source": "IMG_3458.png",
+    "asset": "assets/catalog/studio/fragrance-a88.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A88 — Chanel Gabrielle Eau de Parfum. Specific location and visual identification: left square clear gold-liquid bottle and square gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a89",
+    "source": "IMG_3458.png",
+    "asset": "assets/catalog/studio/fragrance-a89.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A89 — Chanel Paris–Paris Eau de Toilette. Specific location and visual identification: right tall clear pink bottle with black cap; omit white box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a90",
+    "source": "IMG_3459.png",
+    "asset": "assets/catalog/studio/fragrance-a90.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A90 — Chanel Coco Noir Eau de Parfum. Specific location and visual identification: left glossy black rectangular bottle with gold border label and black faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a91",
+    "source": "IMG_3459.png",
+    "asset": "assets/catalog/studio/fragrance-a91.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A91 — Chanel Coco Eau de Parfum. Specific location and visual identification: right clear amber rectangular bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a92",
+    "source": "IMG_3460.png",
+    "asset": "assets/catalog/studio/fragrance-a92.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A92 — Chanel Coco Mademoiselle Eau de Parfum. Specific location and visual identification: left clear rectangular pink liquid bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a93",
+    "source": "IMG_3460.png",
+    "asset": "assets/catalog/studio/fragrance-a93.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A93 — Chanel N°5 Eau de Parfum. Specific location and visual identification: right rectangular amber liquid bottle with faceted clear cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a95",
+    "source": "IMG_3462.png",
+    "asset": "assets/catalog/studio/fragrance-a95.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A95 — Chanel Chance Eau de Toilette. Specific location and visual identification: left round clear golden liquid bottle with silver neck and clear cube cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a96",
+    "source": "IMG_3462.png",
+    "asset": "assets/catalog/studio/fragrance-a96.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A96 — Chanel Chance — Variant Reference. Specific location and visual identification: right round green reference bottle, silver neck, clear cap; screenshot caption says lavender catalog variant needs confirmation. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a97",
+    "source": "IMG_3463.png",
+    "asset": "assets/catalog/studio/fragrance-a97.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A97 — Chanel Chance Eau Tendre. Specific location and visual identification: left round pale pink bottle with silver neck and clear cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a98",
+    "source": "IMG_3463.png",
+    "asset": "assets/catalog/studio/fragrance-a98.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A98 — Chanel N°19 — Concentration Unconfirmed. Specific location and visual identification: right rectangular pale green bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a99",
+    "source": "IMG_3464.png",
+    "asset": "assets/catalog/studio/fragrance-a99.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A99 — Parfums de Marly Kalan Eau de Parfum. Specific location and visual identification: left red rectangular embossed horse bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a100",
+    "source": "IMG_3464.png",
+    "asset": "assets/catalog/studio/fragrance-a100.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A100 — Parfums de Marly Perseus Eau de Parfum. Specific location and visual identification: right yellow orange embossed horse bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a101",
+    "source": "IMG_3465.png",
+    "asset": "assets/catalog/studio/fragrance-a101.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A101 — Parfums de Marly Delina Eau de Parfum. Specific location and visual identification: left pale pink embossed bottle with pink cap and tassels. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a102",
+    "source": "IMG_3465.png",
+    "asset": "assets/catalog/studio/fragrance-a102.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A102 — Parfums de Marly Valaya Exclusif. Specific location and visual identification: right white embossed bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a103",
+    "source": "IMG_3466.png",
+    "asset": "assets/catalog/studio/fragrance-a103.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A103 — Parfums de Marly Greenley Eau de Parfum. Specific location and visual identification: left green embossed horse bottle with silver cylindrical cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a104",
+    "source": "IMG_3466.png",
+    "asset": "assets/catalog/studio/fragrance-a104.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A104 — Parfums de Marly Pegasus Eau de Parfum. Specific location and visual identification: right silver embossed horse bottle with silver cylindrical cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a105",
+    "source": "IMG_3467.png",
+    "asset": "assets/catalog/studio/fragrance-a105.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A105 — Parfums de Marly Layton Eau de Parfum. Specific location and visual identification: left navy blue embossed horse bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a106",
+    "source": "IMG_3467.png",
+    "asset": "assets/catalog/studio/fragrance-a106.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A106 — Parfums de Marly Althaïr Eau de Parfum. Specific location and visual identification: right amber brown embossed horse bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a107",
+    "source": "IMG_3468.png",
+    "asset": "assets/catalog/studio/fragrance-a107.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A107 — Ralph Lauren Polo Red Eau de Toilette. Specific location and visual identification: left red rounded rectangular bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a108",
+    "source": "IMG_3468.png",
+    "asset": "assets/catalog/studio/fragrance-a108.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A108 — Ralph Lauren Polo Blue Eau de Toilette. Specific location and visual identification: right dark blue rectangular bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a109",
+    "source": "IMG_3469.png",
+    "asset": "assets/catalog/studio/fragrance-a109.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A109 — Kayali Fleur Majesty Rose Royale 31 Eau de Parfum. Specific location and visual identification: left pink octagonal bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a110",
+    "source": "IMG_3469.png",
+    "asset": "assets/catalog/studio/fragrance-a110.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A110 — Kayali Yum Pistachio Gelato 33 Eau de Parfum. Specific location and visual identification: right mint green octagonal bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a111",
+    "source": "IMG_3470.png",
+    "asset": "assets/catalog/studio/fragrance-a111.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A111 — Kayali Vanilla Candy Rock Sugar 42 Eau de Parfum. Specific location and visual identification: single pink octagonal bottle with clear faceted cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a112",
+    "source": "IMG_3471.png",
+    "asset": "assets/catalog/studio/fragrance-a112.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A112 — Dior Addict Eau de Parfum. Specific location and visual identification: left tall navy rectangular bottle with silver cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a117",
+    "source": "IMG_3471.png",
+    "asset": "assets/catalog/studio/fragrance-a117.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A117 — Baby Dior Bonne Étoile Scented Water. Specific location and visual identification: right white cylindrical bottle with round white cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a118",
+    "source": "IMG_3472.png",
+    "asset": "assets/catalog/studio/fragrance-a118.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A118 — Dior Miss Dior Eau de Parfum. Specific location and visual identification: left pink rectangular bottle with silver bow and clear cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a119",
+    "source": "IMG_3472.png",
+    "asset": "assets/catalog/studio/fragrance-a119.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A119 — Dior Miss Dior Blooming Bouquet — Reference. Specific location and visual identification: right pale pink rectangular bottle, silver bow and clear cap; exact catalog version unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a120",
+    "source": "IMG_3473.png",
+    "asset": "assets/catalog/studio/fragrance-a120.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A120 — Dior La Collection Privée — Reference. Specific location and visual identification: left tall cylindrical clear bottle, pale liquid, black cylindrical cap and white Dior label; screenshot name unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a121",
+    "source": "IMG_3473.png",
+    "asset": "assets/catalog/studio/fragrance-a121.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A121 — Dior J’adore Eau de Parfum. Specific location and visual identification: right golden teardrop bottle with long gold neck and round clear top. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a123",
+    "source": "IMG_3478.png",
+    "asset": "assets/catalog/studio/fragrance-a123.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A123 — Dior Four-Piece Fragrance Gift Set. Specific location and visual identification: left gift box holding four miniature fragrances; preserve visible arrangement, contents and sizes unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a124",
+    "source": "IMG_3478.png",
+    "asset": "assets/catalog/studio/fragrance-a124.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A124 — Lancôme La Vie Est Belle Eau de Parfum. Specific location and visual identification: right pink liquid clear bottle with grey neck ribbon and clear rectangular cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a125",
+    "source": "IMG_3479.png",
+    "asset": "assets/catalog/studio/fragrance-a125.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A125 — Lancôme La Vie Est Belle Rose Extraordinaire. Specific location and visual identification: left pink bottle with sculpted rose detail and clear cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a127",
+    "source": "IMG_3479.png",
+    "asset": "assets/catalog/studio/fragrance-a127.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A127 — Jean Paul Gaultier Gaultier Divine Eau de Parfum. Specific location and visual identification: right gold female torso bottle with gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a131",
+    "source": "IMG_3480.png",
+    "asset": "assets/catalog/studio/fragrance-a131.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A131 — Jean Paul Gaultier So Scandal! Eau de Parfum. Specific location and visual identification: left red faceted bottle with sculptural gold legs cap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a132",
+    "source": "IMG_3513.png",
+    "asset": "assets/catalog/studio/fragrance-a132.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A132/A236 — Jean Paul Gaultier La Belle Eau de Parfum. Specific location and visual identification: middle red female torso bottle with gold rose neck collar. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a136",
+    "source": "IMG_3481.png",
+    "asset": "assets/catalog/studio/fragrance-a136.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A136 — Initio Side Effect Eau de Parfum. Specific location and visual identification: left dark purple rectangular bottle with gold diamond plaque. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a137",
+    "source": "IMG_3481.png",
+    "asset": "assets/catalog/studio/fragrance-a137.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A137 — Initio Psychedelic Love Eau de Parfum. Specific location and visual identification: right dark purple rectangular bottle with gold diamond plaque. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a138",
+    "source": "IMG_3482.png",
+    "asset": "assets/catalog/studio/fragrance-a138.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A138 — Initio Absolute Aphrodisiac Eau de Parfum. Specific location and visual identification: left black rectangular bottle with red diamond emblem. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a140",
+    "source": "IMG_3482.png",
+    "asset": "assets/catalog/studio/fragrance-a140.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A140 — Initio Oud for Greatness Eau de Parfum. Specific location and visual identification: right black rectangular bottle with elaborate gold ornament and gold plaque. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a141",
+    "source": "IMG_3483.png",
+    "asset": "assets/catalog/studio/fragrance-a141.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A141 — Xerjoff Erba Pura Eau de Parfum. Specific location and visual identification: left turquoise oval bottle with pointed gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a144",
+    "source": "IMG_3483.png",
+    "asset": "assets/catalog/studio/fragrance-a144.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A144 — Xerjoff 17/17 — Edition Reference. Specific location and visual identification: right clear pink oval bottle with floral artwork, pointed gold cap; exact edition unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a145",
+    "source": "IMG_3484.png",
+    "asset": "assets/catalog/studio/fragrance-a145.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A145 — Xerjoff Alexandria Orientale. Specific location and visual identification: left dark amber oval bottle with pointed gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a146",
+    "source": "IMG_3484.png",
+    "asset": "assets/catalog/studio/fragrance-a146.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A146 — Xerjoff Naxos Eau de Parfum. Specific location and visual identification: right pale gold oval bottle with pointed gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a147",
+    "source": "IMG_3485.png",
+    "asset": "assets/catalog/studio/fragrance-a147.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A147 — Xerjoff Renaissance Eau de Parfum. Specific location and visual identification: left pale yellow oval bottle with pointed gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a148",
+    "source": "IMG_3485.png",
+    "asset": "assets/catalog/studio/fragrance-a148.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A148 — Bvlgari Omnia Amethyste Eau de Toilette. Specific location and visual identification: right sculptural purple intertwined ring-shaped bottle. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a149",
+    "source": "catalog/fragrance-web-references/angels-share-50ml.jpg",
+    "asset": "assets/catalog/studio/fragrance-a149.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Edit target: retailer bottle reference, Kilian Angels’ Share 50 mL. Create one individual studio photograph preserving exactly the short crystal-cut tumbler bottle, amber liquid, matching thick cut-glass cap, gold sprayer and diamond gold front plaque reading ANGELS’ SHARE by Kilian. Change only the backdrop and lighting to warm ivory seamless #f4f1e9 with soft subtle shadow. Fully visible single upright front-facing bottle centered with generous margins in portrait 3:4 composition matching the Wholesale Gods catalog. No additional packaging, props, screenshot UI, text overlays or redesign."
+  },
+  {
+    "id": "fragrance-a150",
+    "source": "IMG_3486.png",
+    "asset": "assets/catalog/studio/fragrance-a150.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A150 — Kilian Love, Don’t Be Shy Eau de Parfum. Specific location and visual identification: right rectangular clear pale amber bottle with gold cap and white label; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a151",
+    "source": "IMG_3488.png",
+    "asset": "assets/catalog/studio/fragrance-a151.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A151 — Valentino Donna Eau de Parfum. Specific location and visual identification: left pink studded rectangular bottle with gold neck and cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a152",
+    "source": "IMG_3488.png",
+    "asset": "assets/catalog/studio/fragrance-a152.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A152 — Valentino Donna Born in Roma Coral Fantasy. Specific location and visual identification: right orange pink studded bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a160",
+    "source": "IMG_3489.png",
+    "asset": "assets/catalog/studio/fragrance-a160.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A160 — Valentino Donna Born in Roma Intense. Specific location and visual identification: left dark pink-to-black studded bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a161",
+    "source": "IMG_3514.png",
+    "asset": "assets/catalog/studio/fragrance-a161.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A161/A247 — Valentino Donna Born in Roma Eau de Parfum. Specific location and visual identification: bottom pink studded rectangular bottle with black cap; use actual bottle image, exact variant review pending. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a162",
+    "source": "IMG_3490.png",
+    "asset": "assets/catalog/studio/fragrance-a162.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A162 — Valentino Donna Born in Roma Green Stravaganza. Specific location and visual identification: left light green studded rectangular bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a163",
+    "source": "IMG_3490.png",
+    "asset": "assets/catalog/studio/fragrance-a163.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A163 — Valentino Donna Born in Roma Ivory. Specific location and visual identification: right ivory studded rectangular bottle and pale cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a164",
+    "source": "IMG_3491.png",
+    "asset": "assets/catalog/studio/fragrance-a164.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A164 — Valentino Donna Born in Roma Purple Melancholia. Specific location and visual identification: single purple studded bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a167",
+    "source": "IMG_3493.png",
+    "asset": "assets/catalog/studio/fragrance-a167.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A167 — Prada Paradoxe Intense Eau de Parfum. Specific location and visual identification: top pink triangular bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a170",
+    "source": "IMG_3493.png",
+    "asset": "assets/catalog/studio/fragrance-a170.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A170 — Giorgio Armani Sì Passione Eau de Parfum. Specific location and visual identification: middle red rectangular bottle with rounded black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a171",
+    "source": "IMG_3493.png",
+    "asset": "assets/catalog/studio/fragrance-a171.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A171 — Carolina Herrera Good Girl Dazzling Garden. Specific location and visual identification: bottom purple floral high heel bottle; preserve special-edition artwork. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a172",
+    "source": "IMG_3494.png",
+    "asset": "assets/catalog/studio/fragrance-a172.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A172 — Carolina Herrera Good Girl White Edition. Specific location and visual identification: top white high heel bottle with gold accents. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a173",
+    "source": "IMG_3494.png",
+    "asset": "assets/catalog/studio/fragrance-a173.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A173 — Carolina Herrera Good Girl Blush Eau de Parfum. Specific location and visual identification: middle pale pink high heel bottle with gold heel. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a174",
+    "source": "IMG_3494.png",
+    "asset": "assets/catalog/studio/fragrance-a174.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A174 — Carolina Herrera Very Good Girl Elixir. Specific location and visual identification: bottom red and black gradient high heel bottle. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a175",
+    "source": "IMG_3495.png",
+    "asset": "assets/catalog/studio/fragrance-a175.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A175 — Carolina Herrera Good Girl Eau de Parfum. Specific location and visual identification: top navy blue high heel bottle with gold heel. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a176",
+    "source": "IMG_3495.png",
+    "asset": "assets/catalog/studio/fragrance-a176.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A176 — Mancera Xplicit Vanilla Eau de Parfum. Specific location and visual identification: middle cylindrical clear amber bottle with gold cap and red label; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a177",
+    "source": "IMG_3495.png",
+    "asset": "assets/catalog/studio/fragrance-a177.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A177 — Mancera Instant Crush Eau de Parfum. Specific location and visual identification: bottom clear cylindrical gold liquid bottle with gold cap and pale label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a178",
+    "source": "IMG_3496.png",
+    "asset": "assets/catalog/studio/fragrance-a178.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A178 — Ex Nihilo Fragrance Reference — A178. Specific location and visual identification: top clear rectangular bottle with gold cap and white label, beside white Ex Nihilo box; scent name not legible. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a183",
+    "source": "IMG_3498.png",
+    "asset": "assets/catalog/studio/fragrance-a183.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A183 — Maison Crivelli Hibiscus Mahajád Extrait de Parfum. Specific location and visual identification: top cylindrical amber pink bottle with silver cap and white label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a184",
+    "source": "IMG_3498.png",
+    "asset": "assets/catalog/studio/fragrance-a184.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A184 — Maison Crivelli Tubéreuse Astrale Extrait de Parfum. Specific location and visual identification: middle cylindrical amber red bottle with silver cap and white label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a185",
+    "source": "IMG_3498.png",
+    "asset": "assets/catalog/studio/fragrance-a185.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A185 — Dior Hypnotic Poison Eau de Toilette. Specific location and visual identification: bottom red rounded apple-shaped bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a186",
+    "source": "IMG_3499.png",
+    "asset": "assets/catalog/studio/fragrance-a186.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A186 — Mugler Angel Eau Croisière. Specific location and visual identification: top multicolor blue pink star-shaped bottle. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a187",
+    "source": "IMG_3499.png",
+    "asset": "assets/catalog/studio/fragrance-a187.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A187 — Mugler Angel Eau de Parfum. Specific location and visual identification: middle clear blue star-shaped bottle; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a188",
+    "source": "IMG_3499.png",
+    "asset": "assets/catalog/studio/fragrance-a188.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A188 — Xerjoff Casamorati Dolce Amalfi. Specific location and visual identification: bottom yellow ornate rectangular bottle with gold cap; omit colorful box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a189",
+    "source": "IMG_3500.png",
+    "asset": "assets/catalog/studio/fragrance-a189.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A189 — Lattafa Yara Eau de Parfum. Specific location and visual identification: top pale pink cylindrical bottle with pink cap; supplied range 25–45. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a190",
+    "source": "IMG_3500.png",
+    "asset": "assets/catalog/studio/fragrance-a190.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A190 — Bond No. 9 Madison Avenue Eau de Parfum. Specific location and visual identification: middle pink star-shaped bottle with black bow and cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a191",
+    "source": "IMG_3500.png",
+    "asset": "assets/catalog/studio/fragrance-a191.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A191 — Bond No. 9 New York Musk Eau de Parfum. Specific location and visual identification: bottom green star-shaped bottle with gold circular medallion. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a192",
+    "source": "IMG_3501.png",
+    "asset": "assets/catalog/studio/fragrance-a192.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A192 — Bond No. 9 Beekman Place Eau de Parfum. Specific location and visual identification: top dark green star-shaped bottle with white lettering and green cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a193",
+    "source": "IMG_3501.png",
+    "asset": "assets/catalog/studio/fragrance-a193.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A193 — Bond No. 9 New York Nights Eau de Parfum. Specific location and visual identification: middle blue star-shaped bottle with colorful skyline artwork. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a194",
+    "source": "IMG_3501.png",
+    "asset": "assets/catalog/studio/fragrance-a194.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A194 — Bond No. 9 Sutton Place Eau de Parfum. Specific location and visual identification: bottom dark brown star-shaped bottle with gold lettering and brown cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a195",
+    "source": "IMG_3502.png",
+    "asset": "assets/catalog/studio/fragrance-a195.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A195 — Bond No. 9 Bleecker Street Eau de Parfum. Specific location and visual identification: top dark green star-shaped bottle with colorful circular floral artwork. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a196",
+    "source": "IMG_3502.png",
+    "asset": "assets/catalog/studio/fragrance-a196.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A196 — Bond No. 9 The Scent of Peace Eau de Parfum. Specific location and visual identification: middle pale green star-shaped bottle with silver dove artwork. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a197",
+    "source": "IMG_3502.png",
+    "asset": "assets/catalog/studio/fragrance-a197.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A197 — Bond No. 9 TriBeCa Eau de Parfum. Specific location and visual identification: bottom white star-shaped bottle with gold lettering and cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a198",
+    "source": "IMG_3503.png",
+    "asset": "assets/catalog/studio/fragrance-a198.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A198 — Le Labo Santal 33 Eau de Parfum. Specific location and visual identification: top clear cylindrical bottle with white paper label and black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a199",
+    "source": "IMG_3503.png",
+    "asset": "assets/catalog/studio/fragrance-a199.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A199 — Byredo Mojave Ghost Eau de Parfum. Specific location and visual identification: middle clear cylindrical pale liquid bottle with black domed cap and white label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a200",
+    "source": "IMG_3503.png",
+    "asset": "assets/catalog/studio/fragrance-a200.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A200 — Byredo Rose of No Man’s Land Eau de Parfum. Specific location and visual identification: bottom clear cylindrical bottle with black domed cap and white label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a201",
+    "source": "IMG_3504.png",
+    "asset": "assets/catalog/studio/fragrance-a201.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A201 — Maison Margiela Replica — A201 Reference. Specific location and visual identification: top clear cylindrical amber bottle with exposed silver sprayer and white fabric label; scent not confirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a202",
+    "source": "IMG_3504.png",
+    "asset": "assets/catalog/studio/fragrance-a202.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A202 — Maison Margiela Replica — A202 Reference. Specific location and visual identification: middle clear cylindrical pale amber bottle with exposed silver sprayer and white fabric label; scent not confirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a204",
+    "source": "IMG_3504.png",
+    "asset": "assets/catalog/studio/fragrance-a204.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A204 — Giardini di Toscana Colonia Nobile Eau de Parfum. Specific location and visual identification: bottom white rectangular bottle with gold cap and pale gold label. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a205",
+    "source": "IMG_3505.png",
+    "asset": "assets/catalog/studio/fragrance-a205.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A205 — Dolce & Gabbana Light Blue — Concentration Unconfirmed. Specific location and visual identification: left tall clear pale yellow bottle with light blue rectangular cap; omit blue box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a211",
+    "source": "IMG_3508.png",
+    "asset": "assets/catalog/studio/fragrance-a211.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A211 — Rabanne Pure XS for Her Eau de Parfum. Specific location and visual identification: top pink curvy bottle with black sculptural snake cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a216",
+    "source": "IMG_3508.png",
+    "asset": "assets/catalog/studio/fragrance-a216.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A216 — Moschino Toy 2 Eau de Parfum. Specific location and visual identification: middle clear teddy bear-shaped bottle with gold neck. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a220",
+    "source": "IMG_3508.png",
+    "asset": "assets/catalog/studio/fragrance-a220.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A220 — Hermès Un Jardin sur le Nil Eau de Toilette. Specific location and visual identification: bottom green gradient rectangular bottle with silver round cap; omit green box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a222",
+    "source": "IMG_3509.png",
+    "asset": "assets/catalog/studio/fragrance-a222.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A222 — Mugler Alien Eau de Parfum. Specific location and visual identification: top purple faceted bottle with gold claw-like cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a223",
+    "source": "IMG_3509.png",
+    "asset": "assets/catalog/studio/fragrance-a223.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A223 — Billie Eilish Eilish Eau de Parfum. Specific location and visual identification: middle gold metallic bust sculpture bottle; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a224",
+    "source": "IMG_3509.png",
+    "asset": "assets/catalog/studio/fragrance-a224.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A224 — Unknown Brand Candy Noir — Reference. Specific location and visual identification: bottom dark burgundy purple faceted oval bottle with oversized dark bow cap; exact brand unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a225",
+    "source": "IMG_3510.png",
+    "asset": "assets/catalog/studio/fragrance-a225.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A225 — Ariana Grande Cloud Eau de Parfum. Specific location and visual identification: top light blue round bottle with cloud-shaped base and cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a227",
+    "source": "IMG_3510.png",
+    "asset": "assets/catalog/studio/fragrance-a227.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A227 — Chanel Six-Piece Fragrance Set. Specific location and visual identification: middle miniature fragrance gift set in pale box; preserve supplied arrangement. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a228",
+    "source": "IMG_3510.png",
+    "asset": "assets/catalog/studio/fragrance-a228.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A228 — Prada Four-Piece Mini Fragrance Set. Specific location and visual identification: bottom pale miniature fragrance set box with four small bottles; exact contents unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a235",
+    "source": "IMG_3513.png",
+    "asset": "assets/catalog/studio/fragrance-a235.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A235 — Rabanne Fame Eau de Parfum. Specific location and visual identification: top gold robot-shaped bottle with black details. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a237",
+    "source": "IMG_3513.png",
+    "asset": "assets/catalog/studio/fragrance-a237.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A237 — Jean Paul Gaultier La Belle Paradise Garden Eau de Parfum. Specific location and visual identification: bottom turquoise female torso bottle with floral collar. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a241",
+    "source": "IMG_3514.png",
+    "asset": "assets/catalog/studio/fragrance-a241.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A241 — Rabanne Fame — Edition Reference. Specific location and visual identification: top gold and black robot-shaped reference bottle; caption mentions red edition but reference does not match. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a246",
+    "source": "IMG_3514.png",
+    "asset": "assets/catalog/studio/fragrance-a246.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A246 — Carolina Herrera Good Girl — Special Edition Reference. Specific location and visual identification: middle black high heel bottle with white floral design and gold heel. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a249",
+    "source": "IMG_3515.png",
+    "asset": "assets/catalog/studio/fragrance-a249.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A249 — Dolce & Gabbana Devotion Eau de Parfum. Specific location and visual identification: top clear pale amber rectangular bottle with gold sacred heart plaque. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a252",
+    "source": "IMG_3515.png",
+    "asset": "assets/catalog/studio/fragrance-a252.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A252 — Rabanne Million Gold for Her Eau de Parfum. Specific location and visual identification: middle angular clear gold bottle and geometric gold cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a254",
+    "source": "IMG_3515.png",
+    "asset": "assets/catalog/studio/fragrance-a254.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A254 — Jean Paul Gaultier La Belle Fleur Terrible Eau de Parfum. Specific location and visual identification: bottom blue female torso bottle with colorful floral collar. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a243",
+    "source": "IMG_3517.png",
+    "asset": "assets/catalog/studio/fragrance-a243.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A243 — Yves Saint Laurent Libre Le Parfum. Specific location and visual identification: middle rectangular amber bottle with black asymmetric cap and gold YSL wrap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a256",
+    "source": "IMG_3518.png",
+    "asset": "assets/catalog/studio/fragrance-a256.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A256 — Louis Vuitton Rain Tea. Specific location and visual identification: top green cylindrical bottle with dark green cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a257",
+    "source": "IMG_3518.png",
+    "asset": "assets/catalog/studio/fragrance-a257.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A257 — Louis Vuitton Moon Tale. Specific location and visual identification: middle clear blue cylindrical bottle with orange cap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a258",
+    "source": "IMG_3518.png",
+    "asset": "assets/catalog/studio/fragrance-a258.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A258 — Louis Vuitton Ink Mark. Specific location and visual identification: bottom pale yellow cylindrical bottle with purple cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a260",
+    "source": "IMG_3519.png",
+    "asset": "assets/catalog/studio/fragrance-a260.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A260 — Kayali 81 — Fragrance Reference. Specific location and visual identification: top amber octagonal bottle and clear cap; exact scent unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a262",
+    "source": "IMG_3519.png",
+    "asset": "assets/catalog/studio/fragrance-a262.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A262 — Jimmy Choo I Want Choo Forever — Reference. Specific location and visual identification: bottom dark bottle with gold label and gold round cap; omit box. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a263",
+    "source": "IMG_3520.png",
+    "asset": "assets/catalog/studio/fragrance-a263.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A263 — Jimmy Choo Fragrance Reference — A263. Specific location and visual identification: top gold curvy bottle with round gold cap; exact version unconfirmed. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a264",
+    "source": "IMG_3520.png",
+    "asset": "assets/catalog/studio/fragrance-a264.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A264 — Bond No. 9 Greenwich Village Eau de Parfum. Specific location and visual identification: middle turquoise star-shaped bottle with gold emblem and black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a265",
+    "source": "IMG_3520.png",
+    "asset": "assets/catalog/studio/fragrance-a265.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A265 — Louis Vuitton Attrape-Rêves Eau de Parfum. Specific location and visual identification: bottom clear pink cylindrical bottle with black cap. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  },
+  {
+    "id": "fragrance-a266",
+    "source": "IMG_3521.png",
+    "asset": "assets/catalog/studio/fragrance-a266.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Asset: individual Wholesale Gods catalog studio photograph. Edit target: supplied screenshot. Extract ONLY the product identified as A266 — Kilian Black Phantom Memento Mori Eau de Parfum. Specific location and visual identification: middle black rectangular bottle with black cap and skull plaque; omit box; supplied $345 is for a different gift set. Preserve the pictured bottle shape, cap, glass, liquid color, label design and visible brand/product lettering. Remove all phone/browser/chat UI, bookmark buttons, captions, price text and every other product. ONE upright front-facing bottle centered, complete silhouette, generous margins, on warm ivory seamless #f4f1e9 with soft subtle shadow and restrained luxury studio lighting. Portrait 3:4 composition matching existing catalog. No props, no text overlays, no redesign. Omit packaging unless this entry is a gift set: in that case retain only the pictured gift box and its included miniatures as ONE product. Do not invent scent names, capacity text, components or hidden edition artwork. If reference has insufficient detail, preserve visible features faithfully rather than substituting another product."
+  }
+]

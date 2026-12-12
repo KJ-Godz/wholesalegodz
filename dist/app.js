@@ -32,7 +32,7 @@ function save() {
   badge();
 }
 function matches(p,text) {
-  const index = [p.name,p.color,p.category,p.family,p.department||"",p.ref].join(" ").toLowerCase();
+  const index = [p.name,p.color,p.category,p.family,p.department||"",p.ref,p.brand||"",...(p.supplierRefs||[])].join(" ").toLowerCase();
   return text.trim().toLowerCase().split(/\s+/).every(word => index.includes(word));
 }
 function hasSource(p,number) { return p.sourceNumber===number || p.supportingSourceNumber===number || p.sourceNumbers?.includes(number); }
@@ -40,12 +40,20 @@ function results() { return catalog.filter(p => (currentFloor === "all" || p.dep
 function thumb(p,lazy=true) {
   return '<img src="' + imagePath(p) + '" alt="' + p.name + ' in ' + p.color + '"' + (lazy ? ' loading="lazy"' : '') + '>';
 }
+const money = value => new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(value);
+function unitPrice(p,n=1) { return p.pricing ? (p.pricing.bulkUnitPrice != null && n>=p.pricing.bulkMinimum ? p.pricing.bulkUnitPrice : p.pricing.unitPrice) : null; }
+function priceLabel(p) {
+  if(p.referenceOnly)return "Design reference";
+  if(!p.pricing)return "Price on request";
+  const r=p.pricing;
+  return r.bulkUnitPrice!=null ? money(r.unitPrice)+" / 1–9 · "+money(r.bulkUnitPrice)+" / 10+" : (p.category==="Fragrance"?"Reference ":"")+money(r.unitPrice)+" each";
+}
 function card(p) {
-  return '<article class="card"><button data-open="' + p.id + '" aria-label="Inspect ' + p.name + '"><span class="card-img"><span class="card-no">' + (p.referenceOnly?"DESIGN REFERENCE":p.arrival?"NEW / STUDIO EDIT":"STUDIO EDIT") + '</span>' + thumb(p,true) + '<span class="card-plus" aria-hidden="true">+</span></span><span class="card-caption"><span class="card-title">' + p.name + '</span><span class="card-category">' + p.family + '</span></span><span class="card-finish"><i class="swatch" style="background:' + p.swatch + '"></i>' + p.color + '</span></button></article>';
+  return '<article class="card'+(p.category==='Fragrance'?' fragrance-card':'')+'"><button data-open="' + p.id + '" aria-label="Inspect ' + p.name + '"><span class="card-img"><span class="card-no">' + (p.referenceOnly?"DESIGN REFERENCE":p.arrival?"NEW / STUDIO EDIT":"STUDIO EDIT") + '</span>' + thumb(p,true) + '<span class="card-plus" aria-hidden="true">+</span></span><span class="card-caption"><span class="card-title">' + p.name + '</span><span class="card-category">' + p.family + '</span></span><span class="card-finish"><i class="swatch" style="background:' + p.swatch + '"></i>' + p.color + '</span><span class="card-price">' + priceLabel(p) + '</span></button></article>';
 }
 function sheet(items) {
-  const rows = items.map(p => '<tr><td><button class="line-item" data-open="' + p.id + '">' + thumb(p,true) + '<span><span class="line-title">' + p.name + '</span><span class="line-sub">' + p.color + '</span></span></button></td><td class="hide-small line-ref">' + p.ref + '</td><td class="hide-small">' + p.category + '</td><td><button class="row-add" data-quick="' + p.id + '" aria-label="Add ten units of ' + p.name + '">+ 10 units</button></td></tr>').join("");
-  return '<table class="sheet"><thead><tr><th scope="col">Piece / finish</th><th scope="col" class="hide-small">Item number</th><th scope="col" class="hide-small">Department</th><th scope="col">Buyer bag</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  const rows = items.map(p => '<tr><td><button class="line-item" data-open="' + p.id + '">' + thumb(p,true) + '<span><span class="line-title">' + p.name + '</span><span class="line-sub">' + p.color + '</span></span></button></td><td class="hide-small line-ref">' + p.ref + '</td><td class="hide-small">' + p.category + '</td><td class="line-price">' + priceLabel(p) + '</td><td><button class="row-add" data-quick="' + p.id + '" aria-label="Add ten units of ' + p.name + '">+ 10 units</button></td></tr>').join("");
+  return '<table class="sheet"><thead><tr><th scope="col">Piece / finish</th><th scope="col" class="hide-small">Item number</th><th scope="col" class="hide-small">Department</th><th scope="col">Unit price (USD)</th><th scope="col">Buyer bag</th></tr></thead><tbody>' + rows + '</tbody></table>';
 }
 function render() {
   const items = results();
@@ -56,7 +64,7 @@ function render() {
   get("#query-note").textContent = query?"Search results for “"+query+"”":"Prepared pieces from source "+num(sourceNumber);
   const host = get("#products");
   host.className = items.length && view!=="linesheet" ? "gallery" : "";
-  host.innerHTML = !items.length ? '<p class="empty">'+(currentFloor==="kids"?"Children’s collection awaits confirmed items and sizes.":category!=="All"?"No supplied products match this category yet.":"No matching pieces.")+' <button class="under" data-action="reset">Browse all supplied pieces</button></p>' : view==="linesheet" ? sheet(items) : items.map(card).join("");
+  host.innerHTML = !items.length ? '<p class="empty">'+(currentFloor==="kids"?"Children’s clothing awaits confirmed items and sizes.":category!=="All"?"No supplied products match this category yet.":"No matching pieces.")+' <button class="under" data-action="reset">Browse all supplied pieces</button></p>' : view==="linesheet" ? sheet(items) : items.map(card).join("");
 }
 function renderStudy() {
   const p = catalog[study];if(!p)return;
@@ -83,6 +91,10 @@ function zoom(yes) {
 }
 function productTier() {
   const n = get("#pd-qty").value;
+  const price=selected && units(n) ? unitPrice(selected,Number(n)) : null;
+  get("#pd-price").textContent=selected ? priceLabel(selected) : "";
+  get("#pd-price-note").textContent=selected?.category==="Fragrance" && selected.pricing ? "USD reference price · final quote available on request." : selected?.pricing?.basis==="midpoint" ? "Estimated price · final quote available on request." : selected?.pricing ? "USD per piece · quantity pricing applies to each style and color." : "";
+  get("#pd-quote").textContent=price!=null ? money(price)+" each · "+money(Math.round(price*Number(n)*100)/100)+" for "+Number(n)+" units" : "";
   get("#pd-tier").textContent = units(n) ? tier(Number(n)) + " · " + Number(n) + " requested units" : "Enter a whole number from 1 to 99,999.";
 }
 function openProduct(id,trigger) {
@@ -90,14 +102,16 @@ function openProduct(id,trigger) {
   if (!selected) return;
   detailTrigger=trigger?.closest("dialog") ? get(".search-tool") : trigger;
   const p=selected;
+  get("#product-dialog").classList.toggle("fragrance-product",p.category==="Fragrance");
   get("#pd-photo").src=imagePath(p);
   get("#pd-photo").alt=p.name + ", " + p.color;
-  get("#pd-category").textContent="UNISEX / "+p.family+" / "+(p.referenceOnly?"DESIGN REFERENCE":"SUPPLIED COLLECTION");
+  get("#pd-category").textContent=(p.department||"unisex").toUpperCase()+" / "+p.family+" / "+(p.referenceOnly?"DESIGN REFERENCE":"SUPPLIED COLLECTION");
   get("#pd-name").textContent=p.name;
-  get("#pd-ref").textContent="SHOWROOM REF / "+p.ref;
+  get("#pd-ref").textContent="SHOWROOM REF / "+p.ref+(p.supplierRefs?" · "+p.supplierRefs.join(" / "):"");
   get("#pd-desc").textContent=p.detail;
   get("#pd-color").textContent=p.color;
   get("#pd-swatch").style.background=p.swatch;
+  get("#pd-swatch").hidden=p.category==="Fragrance";
   get("#pd-qty").value=10;
   get('[data-action="add"]').disabled=!!p.referenceOnly;
   get(".order-controls").hidden=!!p.referenceOnly;
@@ -126,14 +140,14 @@ function bag() {
     get("#bag-body").innerHTML='<p class="empty">Your bag is empty. Choose a piece to begin a selection request.</p><button class="button dark-btn" data-action="browse">Browse the goods <span><svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg></span></button>'; return;
   }
   const total=items.reduce((sum,p)=>sum+order[p.id],0);
-  get("#bag-body").innerHTML=items.map(p=>'<div class="mini-row bag-row">'+thumb(p)+'<div class="row-body"><span class="mini-name">'+p.name+'</span><small>'+p.color+'</small><button class="remove" data-remove="'+p.id+'" aria-label="Remove '+p.name+'">Remove</button></div><label class="bag-edit"><input type="number" min="1" max="99999" required step="1" value="'+order[p.id]+'" data-qty="'+p.id+'" aria-label="Quantity for '+p.name+'"> units</label></div>').join("")+'<div class="bag-summary"><div><span>Total units</span><strong>'+total.toLocaleString("en-US")+'</strong></div><div><span>Selection size</span><strong>'+tier(total)+'</strong></div><button class="button dark-btn" data-action="export-bag">Download selection request <span><svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 4v16M5 13l7 7 7-7\"/></svg></span></button><button class="text-link" data-action="preview-dispatch">View the delivery campaign <span><svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg></span></button><p>The CSV records your selection request. Sizes, final pricing and stock require confirmation.</p></div>';
+  get("#bag-body").innerHTML=items.map(p=>'<div class="mini-row bag-row">'+thumb(p)+'<div class="row-body"><span class="mini-name">'+p.name+'</span><small>'+p.color+'</small><small class="bag-price">'+(unitPrice(p,order[p.id])!=null?money(unitPrice(p,order[p.id]))+' each · '+money(Math.round(unitPrice(p,order[p.id])*order[p.id]*100)/100):'Price on request')+'</small><button class="remove" data-remove="'+p.id+'" aria-label="Remove '+p.name+'">Remove</button></div><label class="bag-edit"><input type="number" min="1" max="99999" required step="1" value="'+order[p.id]+'" data-qty="'+p.id+'" aria-label="Quantity for '+p.name+'"> units</label></div>').join("")+'<div class="bag-summary"><div><span>Total units</span><strong>'+total.toLocaleString("en-US")+'</strong></div><div><span>Selection size</span><strong>'+tier(total)+'</strong></div><button class="button dark-btn" data-action="export-bag">Download selection request <span><svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 4v16M5 13l7 7 7-7\"/></svg></span></button><button class="text-link" data-action="preview-dispatch">View the delivery campaign <span><svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg></span></button><p>The CSV records your selection request. Sizes, final pricing and stock require confirmation.</p></div>';
 }
 function exportCSV(isOrder) {
   const items=isOrder?catalog.filter(p=>order[p.id]):results();
   if(!items.length){toast("No goods to export.");return;}
-  const header=["Item number","Name","Department","Category","Style","Finish","Status","Source photo"];
-  if(isOrder)header.push("Requested units");
-  const rows=items.map(p=>{const row=[p.ref,p.name,"Unisex",p.category,p.family,p.color,p.referenceOnly?"Design reference":"Availability unconfirmed",p.sourceName]; if(isOrder)row.push(order[p.id]);return row;});
+  const header=["Item number","Name","Department","Category","Style","Finish","Status","Source photo","Currency","Unit price 1–9","Unit price 10+","Pricing basis"];
+  if(isOrder)header.push("Requested units","Applied unit price","Line amount");
+  const rows=items.map(p=>{const row=[p.ref,p.name,p.department==="unisex"?"Unisex":p.department==="women"?"Women":p.department==="men"?"Men":"Kids",p.category,p.family,p.color,p.referenceOnly?"Design reference":"Availability unconfirmed",p.sourceName,p.pricing?.currency||"",p.pricing?.unitPrice??"",p.pricing?.bulkUnitPrice??"",p.pricing?.basis|| (p.pricing?"Supplied quantity pricing":"Price on request")]; if(isOrder)row.push(order[p.id],unitPrice(p,order[p.id])??"",unitPrice(p,order[p.id])!=null?Math.round(unitPrice(p,order[p.id])*order[p.id]*100)/100:"");return row;});
   const csv=[header,...rows].map(row=>row.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(",")).join("\r\n");
   const url=URL.createObjectURL(new Blob(["\uFEFF",csv],{type:"text/csv;charset=utf-8"}));
   const link=document.createElement("a");
@@ -170,7 +184,7 @@ document.addEventListener("click",event=>{
   const b=event.target.closest("button");if(!b)return;
   const d=b.dataset;
   if(d.filter){if(d.filter!=="Apparel")setDepartment("all");category=d.filter;family="All";sourceNumber=null;render();get('#filters [aria-pressed="true"]').focus({preventScroll:true});}
-  else if(d.family){if(currentFloor==="kids")setDepartment("all");family=d.family;sourceNumber=null;category=family==="Headwear"||family==="Socks"?"Accessories":family==="All"?"All":"Apparel";query="";render();get('#family-filters [aria-pressed="true"]').focus({preventScroll:true});}
+  else if(d.family){if(currentFloor==="kids")setDepartment("all");family=d.family;sourceNumber=null;category=family==="All"?"All":catalog.find(p=>p.family===family)?.category||"All";query="";render();get('#family-filters [aria-pressed="true"]').focus({preventScroll:true});}
   else if(d.open)openProduct(d.open,b);
   else if(d.quick){if(add(d.quick,10))toast("10 units added to buyer bag");}
   else if(d.remove){delete order[d.remove];save();bag();}
@@ -346,7 +360,7 @@ function setDepartment(floor){
   const [number,name,copy]=floorNames[floor],story=departmentCopy[floor];
   get("#arrival-number").textContent=number;get("#arrival-copy").textContent=copy;
   get("#collection-title").textContent=name+" / Selected pieces.";
-  get("#section-meta").textContent=floor==="kids"?"No children’s assortment or sizes have been confirmed. The supplied adult collection remains available from All wholesale.":"A shared unisex collection, thoughtfully selected. Availability and sizing are confirmed on request.";
+  get("#section-meta").textContent=floor==="kids"?"Children’s clothing and sizes await confirmation. Browse the fragrance and adult collections from All wholesale.":"A shared unisex collection, thoughtfully selected. Availability and sizing are confirmed on request.";
   get("#department-title").textContent=story.title;get("#department-kicker").textContent=story.label;get("#department-description").textContent=story.description;
   get("#department-wardrobe").innerHTML=floor==="kids"?'<div class="awaiting-pieces"><span>THE CHILDRENSWEAR COLLECTION</span><h3>Coming when it’s confirmed.</h3><p>Children’s pieces and sizing are being confirmed. Explore the unisex collection in the meantime.</p><button data-action="reset">Browse the collection <svg class=\"wg-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 19 19 5M5 5h14v14\"/></svg></button></div>':featuredPieces(floor).map(p=>'<button data-open="'+p.id+'" aria-label="Inspect '+p.name+'"><span class="wardrobe-hanger" aria-hidden="true"></span>'+thumb(p)+'<span>'+p.name+'<small>THE WHOLESALE EDIT</small></span></button>').join("");
 }

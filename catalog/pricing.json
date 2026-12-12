@@ -1,0 +1,623 @@
+{
+  "rider-zip-black": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6765.jpg",
+    "note": ""
+  },
+  "college-bear-knit-navy": {
+    "currency": "USD",
+    "unitPrice": 299,
+    "bulkUnitPrice": 199,
+    "bulkMinimum": 10,
+    "source": "IMG_6766.jpg",
+    "note": ""
+  },
+  "washed-hoodie-pink": {
+    "currency": "USD",
+    "unitPrice": 349,
+    "bulkUnitPrice": 199.99,
+    "bulkMinimum": 10,
+    "source": "IMG_6767.jpg",
+    "note": ""
+  },
+  "international-satin-trousers-green": {
+    "currency": "USD",
+    "unitPrice": 139,
+    "bulkUnitPrice": 109,
+    "bulkMinimum": 10,
+    "source": "IMG_6769.jpg",
+    "note": "Later instruction supersedes $179 / $139 in IMG_6768.jpg."
+  },
+  "international-satin-top-green": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6770.jpg",
+    "note": ""
+  },
+  "court-23-hoodie-black": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6771.jpg",
+    "note": ""
+  },
+  "piped-track-jacket-white": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6772.jpg",
+    "note": ""
+  },
+  "panel-quarterzip-blue": {
+    "currency": "USD",
+    "unitPrice": 200,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6773.jpg",
+    "note": ""
+  },
+  "vertical-letter-hoodie-navy": {
+    "currency": "USD",
+    "unitPrice": 250,
+    "bulkUnitPrice": 179,
+    "bulkMinimum": 10,
+    "source": "IMG_6774.jpg",
+    "note": "Caption explicitly prices the hoodie; joggers also pictured but not separately priced. IMG_6775.jpg is a duplicate."
+  },
+  "letter-shell-jacket-blue": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6776.jpg",
+    "note": ""
+  },
+  "letter-shell-jacket-red": {
+    "currency": "USD",
+    "unitPrice": 209,
+    "bulkUnitPrice": 169,
+    "bulkMinimum": 10,
+    "source": "IMG_6777.jpg",
+    "note": ""
+  },
+  "crest-pattern-hoodie-1": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": ""
+  },
+  "arc-letter-zip-hoodie-black": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6780.jpg",
+    "note": ""
+  },
+  "alpine-puffer-black": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6781.jpg",
+    "note": ""
+  },
+  "expedition-puffer-black": {
+    "currency": "USD",
+    "unitPrice": 229,
+    "bulkUnitPrice": 179,
+    "bulkMinimum": 10,
+    "source": "IMG_6782.jpg",
+    "note": ""
+  },
+  "panel-jacket-black": {
+    "currency": "USD",
+    "unitPrice": 189,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6784.jpg",
+    "note": ""
+  },
+  "panel-trousers-black": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6785.jpg",
+    "note": ""
+  },
+  "trefoil-track-hoodie": {
+    "currency": "USD",
+    "unitPrice": 229,
+    "bulkUnitPrice": 179,
+    "bulkMinimum": 10,
+    "source": "IMG_6786.jpg",
+    "note": "Explicit final caption overrides the $279 suggested estimate. IMG_6787.jpg duplicates this instruction."
+  },
+  "contour-track-jacket-ivory": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 159,
+    "bulkMinimum": 10,
+    "source": "IMG_6788.jpg",
+    "note": ""
+  },
+  "contour-track-trousers-ivory": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6788.jpg",
+    "note": ""
+  },
+  "crest-track-jacket-burgundy": {
+    "currency": "USD",
+    "unitPrice": 239,
+    "bulkUnitPrice": 189,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": ""
+  },
+  "crest-track-trousers-burgundy": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": ""
+  },
+  "rl-block-hoodie-grey": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6790.jpg",
+    "note": ""
+  },
+  "rl-block-hoodie-black": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6790.jpg",
+    "note": ""
+  },
+  "rl-block-hoodie-navy": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6790.jpg",
+    "note": ""
+  },
+  "rl-block-hoodie-ivory": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6790.jpg",
+    "note": ""
+  },
+  "rider-pullover-grey": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": ""
+  },
+  "rider-pullover-pink": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": ""
+  },
+  "rider-pullover-navy": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": ""
+  },
+  "rider-pullover-red": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": ""
+  },
+  "rider-zip-grey": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6765.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "rider-zip-navy": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6765.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "rider-zip-white": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6765.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "college-bear-knit-green": {
+    "currency": "USD",
+    "unitPrice": 299,
+    "bulkUnitPrice": 199,
+    "bulkMinimum": 10,
+    "source": "IMG_6766.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "washed-hoodie-black": {
+    "currency": "USD",
+    "unitPrice": 349,
+    "bulkUnitPrice": 199.99,
+    "bulkMinimum": 10,
+    "source": "IMG_6767.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "washed-hoodie-grey": {
+    "currency": "USD",
+    "unitPrice": 349,
+    "bulkUnitPrice": 199.99,
+    "bulkMinimum": 10,
+    "source": "IMG_6767.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "international-satin-trousers-black": {
+    "currency": "USD",
+    "unitPrice": 139,
+    "bulkUnitPrice": 109,
+    "bulkMinimum": 10,
+    "source": "IMG_6769.jpg",
+    "note": "Applied across colorways of the same style; client review pending. Later instruction supersedes $179 / $139 in IMG_6768.jpg."
+  },
+  "international-satin-trousers-sky": {
+    "currency": "USD",
+    "unitPrice": 139,
+    "bulkUnitPrice": 109,
+    "bulkMinimum": 10,
+    "source": "IMG_6769.jpg",
+    "note": "Applied across colorways of the same style; client review pending. Later instruction supersedes $179 / $139 in IMG_6768.jpg."
+  },
+  "international-satin-top-black": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6770.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "international-satin-top-sky": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6770.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "court-23-hoodie-blue": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6771.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "court-23-hoodie-pink": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6771.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "piped-track-jacket-black": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6772.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "panel-quarterzip-red": {
+    "currency": "USD",
+    "unitPrice": 200,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6773.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "vertical-letter-hoodie-grey": {
+    "currency": "USD",
+    "unitPrice": 250,
+    "bulkUnitPrice": 179,
+    "bulkMinimum": 10,
+    "source": "IMG_6774.jpg",
+    "note": "Applied across colorways of the same style; client review pending. Caption explicitly prices the hoodie; joggers also pictured but not separately priced. IMG_6775.jpg is a duplicate."
+  },
+  "crest-pattern-hoodie-2": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-3": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-4": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-5": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-6": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-7": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-8": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-9": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-10": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-11": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-12": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-13": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-14": {
+    "currency": "USD",
+    "unitPrice": 179,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6778.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-pattern-hoodie-15": {
+    "currency": "USD",
+    "unitPrice": 87.5,
+    "source": "IMG_6037.PNG",
+    "basis": "midpoint",
+    "lowOption": 65,
+    "midpointOption": 87.5,
+    "range": [
+      65,
+      110
+    ],
+    "note": "Color-specific new-resale estimate. Midpoint is provisional; client can select low-end option. No bulk discount supplied."
+  },
+  "arc-letter-zip-hoodie-grey": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6780.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "alpine-puffer-navy": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6781.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "alpine-puffer-olive": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6781.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "expedition-puffer-sky": {
+    "currency": "USD",
+    "unitPrice": 229,
+    "bulkUnitPrice": 179,
+    "bulkMinimum": 10,
+    "source": "IMG_6782.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "panel-jacket-silver": {
+    "currency": "USD",
+    "unitPrice": 189,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6784.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "panel-jacket-navy": {
+    "currency": "USD",
+    "unitPrice": 189,
+    "bulkUnitPrice": 149,
+    "bulkMinimum": 10,
+    "source": "IMG_6784.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "panel-trousers-silver": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6785.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "panel-trousers-navy": {
+    "currency": "USD",
+    "unitPrice": 149,
+    "bulkUnitPrice": 129,
+    "bulkMinimum": 10,
+    "source": "IMG_6785.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "contour-track-jacket-black": {
+    "currency": "USD",
+    "unitPrice": 199,
+    "bulkUnitPrice": 159,
+    "bulkMinimum": 10,
+    "source": "IMG_6788.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "contour-track-trousers-black": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6788.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-jacket-sky": {
+    "currency": "USD",
+    "unitPrice": 239,
+    "bulkUnitPrice": 189,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-jacket-olive": {
+    "currency": "USD",
+    "unitPrice": 239,
+    "bulkUnitPrice": 189,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-jacket-black": {
+    "currency": "USD",
+    "unitPrice": 239,
+    "bulkUnitPrice": 189,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-trousers-sky": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-trousers-olive": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "crest-track-trousers-black": {
+    "currency": "USD",
+    "unitPrice": 169,
+    "bulkUnitPrice": 139,
+    "bulkMinimum": 10,
+    "source": "IMG_6789.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "rider-pullover-yellow": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  },
+  "rider-pullover-blue": {
+    "currency": "USD",
+    "unitPrice": 129,
+    "bulkUnitPrice": 99,
+    "bulkMinimum": 10,
+    "source": "IMG_6791.jpg",
+    "note": "Applied across colorways of the same style; client review pending. "
+  }
+}

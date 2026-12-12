@@ -1,0 +1,13 @@
+[
+  {"item":"Supreme × Umbro cream/red/black track jacket","source":"IMG_6026 2.PNG","range":[250,400],"low":250,"midpoint":325,"status":"Superseded by explicit Contour Track Jacket $199 / $159 in IMG_6788.jpg"},
+  {"item":"Supreme × Umbro cream/red/black track pants","source":"IMG_6026 2.PNG","range":[180,300],"low":180,"midpoint":240,"status":"Superseded by explicit Contour Track Trousers $169 / $139 in IMG_6788.jpg"},
+  {"item":"Supreme × Umbro complete tracksuit","source":"IMG_6026 2.PNG","range":[430,700],"low":430,"midpoint":565,"status":"Reference only; website sells individual pieces"},
+  {"item":"Green floral hoodie, new resale","source":"IMG_6037.PNG","range":[65,110],"low":65,"midpoint":87.5,"status":"Midpoint applied provisionally to green Crest Pattern Hoodie; no bulk discount supplied"},
+  {"item":"Woodland camo hoodie","source":"IMG_6038.PNG","range":[299,422],"low":299,"midpoint":360.5,"status":"Not in current catalog; later explicit $229 / $159 supplied in IMG_6792.jpg"},
+  {"item":"Woodland camo sweatpants","source":"IMG_6038.PNG","range":[198,327],"low":198,"midpoint":262.5,"status":"Not in current catalog; later explicit $149 / $119 supplied in IMG_6792.jpg"},
+  {"item":"Woodland camo complete set","source":"IMG_6038.PNG","range":[497,749],"low":497,"midpoint":623,"status":"Not in current catalog; individual-piece instructions take priority"},
+  {"item":"Marmot black puffer, new resale","source":"IMG_6041.PNG","range":[150,250],"low":150,"midpoint":200,"status":"Superseded by Expedition Puffer $229 / $179 in IMG_6782.jpg"},
+  {"item":"Marmot cream/ice blue puffer, new resale","source":"IMG_6043.PNG","range":[180,300],"low":180,"midpoint":240,"status":"Expedition Puffer style tier applied across colors; review pending"},
+  {"item":"Acne Studios pink hoodie, new resale","source":"IMG_6046.PNG","range":[180,300],"low":180,"midpoint":240,"status":"Superseded by Washed Pullover Hoodie $349 / $199.99 in IMG_6767.jpg"},
+  {"item":"Supreme × Nike lightweight crew socks, per pair","source":"IMG_6047.PNG","range":[25,40],"low":25,"midpoint":32.5,"status":"Not in current catalog; existing Logo Crew Socks are a different Hanes style"}
+]

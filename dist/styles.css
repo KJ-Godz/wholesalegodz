@@ -8,3 +8,28 @@ dialog{color:var(--ink);border:0;padding:0;background:var(--paper);max-width:cal
 @media(max-width:680px){:root{--pad:19px}.demo-bar{gap:8px;padding-inline:15px}.demo-label{font-size:8px;gap:6px;letter-spacing:.08em}.demo-nav{gap:13px}.demo-nav a{font-size:10px;gap:3px;min-height:36px}.demo-nav a i{font-size:8px}.mast{min-height:63px;gap:12px}.brand{font-size:34px}.brand span{font-size:7px;margin-top:3px}.main-nav{display:none}.tools{gap:12px}.tools button{gap:5px}.tools button>span{display:none}.tools svg{width:19px;height:19px}.tools b{font-size:9px;min-width:17px;height:17px}.campaign{height:clamp(510px,70svh,660px);min-height:0;align-items:flex-end}.campaign-photo{object-position:68% 18%}.campaign-shade{background:linear-gradient(0deg,rgba(20,6,7,.78),rgba(25,8,9,.17) 64%,rgba(27,9,10,.04))}.campaign-copy{padding:0 var(--pad) 52px}.campaign-copy h1{font-size:clamp(78px,17vw,110px);margin:20px 0 13px}.campaign-copy p{font-size:13px}.campaign-copy .light-btn{margin-top:16px;min-height:42px;padding:12px 14px}.campaign-index{display:none}.campaign-mark{bottom:16px;font-size:8px}.kicker{font-size:8px;gap:8px}.kicker b{width:19px}.selection{padding-block:45px 55px}.selection-top{display:block}.selection-meta{margin-top:13px;text-align:left;font-size:11px;line-height:1.5}.selection-meta br{display:none}.selection-meta br::after{content:" "}.selection h2{font-size:56px}.catalog-controls{margin-top:22px;gap:8px}.filters{gap:17px}.filters button{font-size:11px;min-height:45px}.index-action{display:none}.catalog-stats{font-size:8px;margin:12px 0}.gallery,.studio-mode .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}.card-img,.studio-mode .card-img{aspect-ratio:3/4}.card-no{left:8px;top:8px;font-size:8px}.card-plus{right:7px;bottom:7px;width:24px;height:24px;font-size:17px}.card-caption{display:block;padding:9px 0 4px}.card-title{font-size:21px}.card-category{display:none}.card-finish{font-size:10px}.guide{gap:25px;padding-block:43px}.guide h2{font-size:47px}.guide-head p{font-size:13px;margin-top:13px}.tiers{gap:10px}.tiers .micro{font-size:8px;letter-spacing:.06em}.tiers strong{font-size:27px;margin:13px 0 6px}.tiers small{font-size:9px}.tiers p{font-size:11px}.tiers>div{padding-top:10px}footer{flex-wrap:wrap;gap:16px;padding-block:25px}footer p{order:3;width:100%;font-size:10px}.foot-brand{font-size:29px}.studio{grid-template-columns:1fr}.studio-intro{padding:30px var(--pad) 25px}.studio h1{font-size:66px;margin:15px 0 10px}.studio h1 br{display:none}.studio h1 i::before{content:" "}.studio-intro p{font-size:13px}.studio-intro .text-link{margin-top:10px}.studio-stage{min-height:345px}.stage-label,.stage-bottom{left:15px;right:15px}.stage-label{top:14px}.stage-bottom{bottom:12px}.linesheet .selection h2{font-size:59px}.linesheet .catalog-controls{flex-wrap:wrap;gap:0;align-items:center}.linesheet .index-action{display:flex;min-height:31px;margin-left:auto}.sheet .hide-small{display:none}.sheet th,.sheet td{padding-inline:4px}.line-item{gap:8px}.line-item img{width:39px;height:51px}.line-title{font-size:17px}.line-sub{font-size:9px}.row-add{font-size:10px;padding:8px}.product-shell{grid-template-columns:1fr;width:min(480px,calc(100vw - 16px))}dialog{max-width:calc(100% - 12px);max-height:calc(100dvh - 14px)}.drawer{max-width:100%;max-height:100dvh}.product-visual{min-height:0;height:clamp(200px,36dvh,320px)}.product-info{padding:20px}.product-info h2{font-size:40px;margin:12px 0 8px}.product-info p{margin:13px 0 10px;font-size:13px}.order-controls{margin:14px 0 10px;padding-top:12px}.photo-caption{top:12px;left:12px;right:55px}.photo-tools{bottom:8px}.photo-tools button{padding:5px 9px}.close{right:8px;top:8px;width:32px;height:32px}.drawer-inner{padding:55px 20px 30px}}
 @media(max-width:370px){.demo-label{font-size:7px}.demo-nav{gap:9px}.filters{gap:12px}.brand{font-size:30px}.tiers strong{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body:not(.full-motion) *,body:not(.full-motion) *::before,body:not(.full-motion) *::after{transition:none!important;animation:none!important}}
+
+/* Supplied unit pricing */
+.card-price{display:block;padding:0 0 18px;font-size:12px;line-height:1.6;letter-spacing:.02em;color:var(--ink,#28251f)}
+.product-pricing{margin:20px 0;padding:16px 0;border-top:1px solid #d8d0c0;border-bottom:1px solid #d8d0c0}
+#pd-price{font-weight:600;font-size:17px;line-height:1.5;margin:0}
+#pd-price-note{font-size:12px;line-height:1.6;margin:6px 0;color:#645d50}
+#pd-quote{font-size:14px;margin:8px 0 0}
+.line-price{font-size:12px;line-height:1.6;min-width:110px}
+.bag-price{display:block;margin-top:5px}
+
+@media(max-width:680px){
+ .sheet{table-layout:fixed}
+ .sheet th:first-child,.sheet td:first-child{width:48%}
+ .sheet .line-price{min-width:0;width:27%;font-size:10px;overflow-wrap:anywhere}
+ .sheet th:last-child,.sheet td:last-child{width:25%}
+ .sheet .line-item{gap:6px;max-width:100%}
+ .sheet .line-item img{flex:0 0 30px;width:30px;height:40px}
+ .sheet .line-title{font-size:15px;overflow-wrap:anywhere}
+ .sheet .row-add{white-space:normal;font-size:10px;padding:8px 4px}
+ .card-price{font-size:11px;padding-bottom:6px}
+}
+
+.fragrance-card .card-img{background:#f4f1e9}
+.fragrance-card .card-img img,#product-dialog.fragrance-product .zoom-area img{object-fit:contain}
+.fragrance-card .card-finish .swatch{display:none}

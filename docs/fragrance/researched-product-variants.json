@@ -1,0 +1,398 @@
+[
+  {
+    "id": "a52",
+    "url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum.js",
+    "title": "Lost Cherry Eau de Parfum",
+    "variants": [
+      {
+        "id": 53394850250965,
+        "title": "1.7 fl oz",
+        "price": 40500,
+        "available": true
+      },
+      {
+        "id": 53030230065365,
+        "title": "0.34 fl oz",
+        "price": 9000,
+        "available": true
+      },
+      {
+        "id": 53394850218197,
+        "title": "1.0 fl oz",
+        "price": 26500,
+        "available": true
+      },
+      {
+        "id": 53031546618069,
+        "title": "3.4 fl oz",
+        "price": 63000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a53",
+    "url": "https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum.js",
+    "title": "Black Orchid Eau de Parfum",
+    "variants": [
+      {
+        "id": 53031545897173,
+        "title": "1.7 fl oz",
+        "price": 16500,
+        "available": true
+      },
+      {
+        "id": 53026399715541,
+        "title": "0.34 fl oz",
+        "price": 5500,
+        "available": true
+      },
+      {
+        "id": 53031545864405,
+        "title": "1.0 fl oz",
+        "price": 12500,
+        "available": true
+      },
+      {
+        "id": 53031545929941,
+        "title": "3.4 fl oz",
+        "price": 24000,
+        "available": true
+      },
+      {
+        "id": 53031545962709,
+        "title": "5.0 fl oz",
+        "price": 28000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a54",
+    "url": "https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum.js",
+    "title": "Soleil Blanc Eau de Parfum",
+    "variants": [
+      {
+        "id": 53394971689173,
+        "title": "1.7 fl oz",
+        "price": 30000,
+        "available": true
+      },
+      {
+        "id": 53014994583765,
+        "title": "0.34 fl oz",
+        "price": 7500,
+        "available": true
+      },
+      {
+        "id": 53023410815189,
+        "title": "3.4 fl oz",
+        "price": 46000,
+        "available": true
+      },
+      {
+        "id": 53026874327253,
+        "title": "8.5 fl oz",
+        "price": 89000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a55",
+    "url": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum.js",
+    "title": "Ombr\u00e9 Leather Eau De Parfum",
+    "variants": [
+      {
+        "id": 53031543177429,
+        "title": "1.7 fl oz",
+        "price": 16500,
+        "available": true
+      },
+      {
+        "id": 53031543144661,
+        "title": "0.34 fl oz",
+        "price": 5500,
+        "available": true
+      },
+      {
+        "id": 53031543210197,
+        "title": "3.4 fl oz",
+        "price": 24000,
+        "available": true
+      },
+      {
+        "id": 53031405945045,
+        "title": "5.0 fl oz",
+        "price": 28000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a56",
+    "url": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum.js",
+    "title": "Neroli Portofino Eau de Parfum",
+    "variants": [
+      {
+        "id": 53031546847445,
+        "title": "1.7 fl oz",
+        "price": 30000,
+        "available": true
+      },
+      {
+        "id": 53026873376981,
+        "title": "0.34 fl oz",
+        "price": 7500,
+        "available": true
+      },
+      {
+        "id": 53031546814677,
+        "title": "1.0 fl oz",
+        "price": 20200,
+        "available": true
+      },
+      {
+        "id": 53031546880213,
+        "title": "3.4 fl oz",
+        "price": 46000,
+        "available": true
+      },
+      {
+        "id": 53031546912981,
+        "title": "8.4 fl oz",
+        "price": 89000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a57",
+    "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum.js",
+    "title": "Electric Cherry Eau de Parfum",
+    "variants": [
+      {
+        "id": 53031541997781,
+        "title": "1.7 fl oz",
+        "price": 40500,
+        "available": true
+      },
+      {
+        "id": 53029264130261,
+        "title": "0.34 fl oz",
+        "price": 9000,
+        "available": false
+      },
+      {
+        "id": 53394972442837,
+        "title": "1.0 fl oz",
+        "price": 26500,
+        "available": true
+      },
+      {
+        "id": 53031542030549,
+        "title": "3.4 fl oz",
+        "price": 63000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": "a58",
+    "url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum.js",
+    "title": "Tobacco Vanille Eau de Parfum",
+    "variants": [
+      {
+        "id": 53394850414805,
+        "title": "1.7 fl oz",
+        "price": 30000,
+        "available": true
+      },
+      {
+        "id": 53030971572437,
+        "title": "0.34 fl oz",
+        "price": 7500,
+        "available": true
+      },
+      {
+        "id": 53031406633173,
+        "title": "3.4 fl oz",
+        "price": 46000,
+        "available": true
+      },
+      {
+        "id": 53031542522069,
+        "title": "8.5 fl oz",
+        "price": 89000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a59",
+    "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum.js",
+    "title": "Fucking Fabulous Eau de Parfum",
+    "variants": [
+      {
+        "id": 53031543767253,
+        "title": "1.7 fl oz",
+        "price": 40500,
+        "available": true
+      },
+      {
+        "id": 53018041221333,
+        "title": "0.34 fl oz",
+        "price": 9000,
+        "available": true
+      },
+      {
+        "id": 53031543734485,
+        "title": "1.0 fl oz",
+        "price": 26500,
+        "available": true
+      },
+      {
+        "id": 53031543800021,
+        "title": "3.4 fl oz",
+        "price": 63000,
+        "available": true
+      },
+      {
+        "id": 53031543832789,
+        "title": "8.5 fl oz",
+        "price": 135000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": "a60",
+    "url": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum.js",
+    "title": "Vanilla Sex Eau de Parfum",
+    "variants": [
+      {
+        "id": 53030230851797,
+        "title": "1.7 fl oz",
+        "price": 40500,
+        "available": true
+      },
+      {
+        "id": 53029482430677,
+        "title": "0.34 fl oz",
+        "price": 9000,
+        "available": true
+      },
+      {
+        "id": 53031545536725,
+        "title": "1.0 fl oz",
+        "price": 26500,
+        "available": true
+      },
+      {
+        "id": 53031545569493,
+        "title": "3.4 fl oz",
+        "price": 61500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a63",
+    "url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum.js",
+    "title": "Oud Wood Eau de Parfum",
+    "variants": [
+      {
+        "id": 53031546683605,
+        "title": "1.7 fl oz",
+        "price": 30000,
+        "available": true
+      },
+      {
+        "id": 53031406502101,
+        "title": "1.0 fl oz",
+        "price": 20200,
+        "available": true
+      },
+      {
+        "id": 53031546716373,
+        "title": "3.4 fl oz",
+        "price": 46000,
+        "available": true
+      },
+      {
+        "id": 53031546749141,
+        "title": "8.5 fl oz",
+        "price": 89000,
+        "available": true
+      },
+      {
+        "id": 53031406469333,
+        "title": "0.34 fl oz",
+        "price": 7500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a99",
+    "url": "https://us.parfums-de-marly.com/products/kalan.js",
+    "title": "Kalan",
+    "variants": [
+      {
+        "id": 40036845551810,
+        "title": "75ml",
+        "price": 29000,
+        "available": true
+      },
+      {
+        "id": 40036845519042,
+        "title": "125ml",
+        "price": 40000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a100",
+    "url": "https://us.parfums-de-marly.com/products/perseus.js",
+    "title": "Perseus",
+    "variants": [
+      {
+        "id": 47699224330587,
+        "title": "75ml",
+        "price": 29000,
+        "available": true
+      },
+      {
+        "id": 47699224297819,
+        "title": "125ml",
+        "price": 40000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a32",
+    "url": "https://creedboutique.com/products/eladaria.js",
+    "title": "Eladaria",
+    "variants": [
+      {
+        "id": 41982940184673,
+        "title": "30ml",
+        "price": 31000,
+        "available": true
+      },
+      {
+        "id": 41982940217441,
+        "title": "75ml",
+        "price": 46000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "a33",
+    "url": "https://creedboutique.com/products/fragaria.js",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

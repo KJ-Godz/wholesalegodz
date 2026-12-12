@@ -1,0 +1,250 @@
+WHOLESALE GODS — FRAGRANCE INVENTORY AND CLIENT PRICE REVIEW
+Prepared: December 12, 2026
+Currency: USD
+
+143 entries were identified from the 73 supplied screenshots. Repeated views share a record; distinct or uncertain versions retain their A-number.
+These are reference prices for client review, not confirmed wholesale costs. No quantity discounts have been invented.
+Supplied exact amounts are retained. Approximate amounts remain estimates. For supplied ranges, both low and midpoint choices are recorded; midpoint is provisional.
+Where identifiable, missing prices are researched against the exact stated size and concentration; URLs and the check date are retained.
+Unmatched editions, unknown capacities, gift-set prices for single bottles and ambiguous products remain flagged.
+Images are generated studio edits for presentation; compare original references for exact bottle and label details.
+The supplied screenshots include two men’s Polo bottles and one Baby Dior reference; these are classified separately from women’s/unisex stock.
+
+ENTRY LIST
+A-number(s) | Product | Size reference | USD price | Basis | Price source / research | Image asset | Review notes
+A4 | Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum | 70 mL | $360.00 | supplied-reference | IMG_3435.png | assets/catalog/studio/fragrance-a4.webp | 
+A5 | Maison Francis Kurkdjian Grand Soir Eau de Parfum | 70 mL | $275.00 | supplied-reference | IMG_3435.png | assets/catalog/studio/fragrance-a5.webp | 
+A15 | Louis Vuitton California Dream | 100 mL | $360.00 | supplied-estimate | IMG_3436.png | assets/catalog/studio/fragrance-a15.webp | 
+A16 | Louis Vuitton Afternoon Swim | 100 mL | $360.00 | supplied-estimate | IMG_3436.png | assets/catalog/studio/fragrance-a16.webp | 
+A28,A261 | Burberry Her Elixir de Parfum | 100 mL | $192.00 | supplied-reference | IMG_3519.png | assets/catalog/studio/fragrance-a28.webp | 
+A30 | Creed Aventus for Her | 75 mL | $460.00 | supplied-reference | IMG_3441.png | assets/catalog/studio/fragrance-a30.webp | 
+A32 | Creed Eladaria | 75 mL | $460.00 | researched-retail | https://creedboutique.com/products/eladaria?variant=41982940217441 | assets/catalog/studio/fragrance-a32.webp | Official manufacturer USD reference, exact 75 mL / 75ml variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A33 | Creed Fragaria | 75 mL | $335.00 | researched-retail | https://www.selfridges.com/US/en/product/creed-fragaria-eau-de-parfum-75ml_R04417561/ | assets/catalog/studio/fragrance-a33.webp | Selfridges US listed 75 mL price checked December 12, 2026; taxes and duties excluded. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A35 | Creed Love in White | 75 mL | $460.00 | supplied-estimate | IMG_3442.png | assets/catalog/studio/fragrance-a35.webp | 
+A43 | Giorgio Armani My Way Eau de Parfum | 50 mL | $140.00 | supplied-estimate | IMG_3443.png | assets/catalog/studio/fragrance-a43.webp | 
+A52 | Tom Ford Lost Cherry Eau de Parfum | 50 mL | $405.00 | researched-retail | https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum?variant=53394850250965 | assets/catalog/studio/fragrance-a52.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A53 | Tom Ford Black Orchid Eau de Parfum | 100 mL | $240.00 | researched-retail | https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum?variant=53031545929941 | assets/catalog/studio/fragrance-a53.webp | Official manufacturer USD reference, exact 100 mL / 3.4 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A54 | Tom Ford Soleil Blanc Eau de Parfum | 50 mL | $300.00 | researched-retail | https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum?variant=53394971689173 | assets/catalog/studio/fragrance-a54.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A55 | Tom Ford Ombré Leather Eau de Parfum | 100 mL | $240.00 | researched-retail | https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum?variant=53031543210197 | assets/catalog/studio/fragrance-a55.webp | Official manufacturer USD reference, exact 100 mL / 3.4 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A56 | Tom Ford Neroli Portofino Eau de Parfum | 50 mL | $300.00 | researched-retail | https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum?variant=53031546847445 | assets/catalog/studio/fragrance-a56.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A57 | Tom Ford Electric Cherry Eau de Parfum | 50 mL | $405.00 | researched-retail | https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum?variant=53031541997781 | assets/catalog/studio/fragrance-a57.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A58 | Tom Ford Tobacco Vanille Eau de Parfum | 50 mL | $300.00 | researched-retail | https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum?variant=53394850414805 | assets/catalog/studio/fragrance-a58.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A59 | Tom Ford Fabulous Eau de Parfum | 50 mL | $405.00 | researched-retail | https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum?variant=53031543767253 | assets/catalog/studio/fragrance-a59.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A60 | Tom Ford Vanilla Sex Eau de Parfum | 50 mL | $405.00 | researched-retail | https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum?variant=53030230851797 | assets/catalog/studio/fragrance-a60.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A62 | Tom Ford Bitter Peach Eau de Parfum | 50 mL | $335.00 | midpoint | IMG_3448.png | assets/catalog/studio/fragrance-a62.webp | Midpoint of supplied $265–$405 size-dependent range. Low option $265; midpoint $335. The 50 mL pictured size needs price confirmation.
+A63 | Tom Ford Oud Wood Eau de Parfum | 50 mL | $300.00 | researched-retail | https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum?variant=53031546683605 | assets/catalog/studio/fragrance-a63.webp | Official manufacturer USD reference, exact 50 mL / 1.7 fl oz variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A64 | Gucci Flora Gorgeous Gardenia Eau de Parfum | 100 mL | $188.00 | supplied-reference | IMG_3450.png | assets/catalog/studio/fragrance-a64.webp | 
+A65 | Gucci Flora Gorgeous Jasmine Eau de Parfum | 100 mL | $188.00 | supplied-estimate | IMG_3450.png | assets/catalog/studio/fragrance-a65.webp | 
+A66 | Gucci Bloom Eau de Parfum | 100 mL | $168.00 | researched-retail | https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099 | assets/catalog/studio/fragrance-a66.webp | Matching listed size retail reference checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A67 | Gucci Guilty — Concentration Unconfirmed | 90 mL | PRICE ON REQUEST | Unmatched / price missing | IMG_3451.png | assets/catalog/studio/fragrance-a67.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A68 | Gucci Bamboo Eau de Parfum | 75 mL | $160.00 | researched-retail | https://www.harrods.com/en-us/designers/gucci/perfume | assets/catalog/studio/fragrance-a68.webp | Matching listed size retail reference checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A72 | Yves Saint Laurent Libre Eau de Parfum | 90 mL | $165.00 | supplied-estimate | IMG_3454.png | assets/catalog/studio/fragrance-a72.webp | 
+A76 | Yves Saint Laurent Black Opium Eau de Parfum | 90 mL | $165.00 | supplied-estimate | IMG_3454.png | assets/catalog/studio/fragrance-a76.webp | 
+A77 | Yves Saint Laurent Mon Paris Eau de Parfum | 90 mL | $162.00 | supplied-reference | IMG_3456.png | assets/catalog/studio/fragrance-a77.webp | 
+A78 | Yves Saint Laurent Black Opium — Variant Reference | 90 mL | $174.00 | supplied-reference | IMG_3456.png | assets/catalog/studio/fragrance-a78.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A84 | Versace Bright Crystal Eau de Toilette | 90 mL | $110.00 | supplied-estimate | IMG_3457.png | assets/catalog/studio/fragrance-a84.webp | 
+A88 | Chanel Gabrielle Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3458.png | assets/catalog/studio/fragrance-a88.webp | 
+A89 | Chanel Paris–Paris Eau de Toilette | 125 mL | $172.00 | researched-retail | https://www.chanel.com/us/fragrance/p/102440/paris-paris-les-eaux-de-chanel-eau-de-toilette-spray/ | assets/catalog/studio/fragrance-a89.webp | Matching listed size retail reference checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A90 | Chanel Coco Noir Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3459.png | assets/catalog/studio/fragrance-a90.webp | 
+A91 | Chanel Coco Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3459.png | assets/catalog/studio/fragrance-a91.webp | 
+A92 | Chanel Coco Mademoiselle Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3460.png | assets/catalog/studio/fragrance-a92.webp | 
+A93 | Chanel N°5 Eau de Parfum | 100 mL | $190.00 | supplied-reference | IMG_3460.png | assets/catalog/studio/fragrance-a93.webp | 
+A95 | Chanel Chance Eau de Toilette | 100 mL | $145.00 | supplied-estimate | IMG_3462.png | assets/catalog/studio/fragrance-a95.webp | 
+A96 | Chanel Chance — Variant Reference | Size to confirm | $145.00 | supplied-estimate | IMG_3462.png | assets/catalog/studio/fragrance-a96.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A97 | Chanel Chance Eau Tendre | 100 mL | $145.00 | supplied-estimate | IMG_3463.png | assets/catalog/studio/fragrance-a97.webp | 
+A98 | Chanel N°19 — Concentration Unconfirmed | 100 mL | $165.00 | supplied-estimate | IMG_3463.png | assets/catalog/studio/fragrance-a98.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A99 | Parfums de Marly Kalan Eau de Parfum | 125 mL | $400.00 | researched-retail | https://us.parfums-de-marly.com/products/kalan?variant=40036845519042 | assets/catalog/studio/fragrance-a99.webp | Official manufacturer USD reference, exact 125 mL / 125ml variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A100 | Parfums de Marly Perseus Eau de Parfum | 125 mL | $400.00 | researched-retail | https://us.parfums-de-marly.com/products/perseus?variant=47699224297819 | assets/catalog/studio/fragrance-a100.webp | Official manufacturer USD reference, exact 125 mL / 125ml variant checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A101 | Parfums de Marly Delina Eau de Parfum | 75 mL | $410.00 | supplied-reference | IMG_3465.png | assets/catalog/studio/fragrance-a101.webp | 
+A102 | Parfums de Marly Valaya Exclusif | 75 mL | $430.00 | supplied-reference | IMG_3465.png | assets/catalog/studio/fragrance-a102.webp | 
+A103 | Parfums de Marly Greenley Eau de Parfum | 125 mL | $385.00 | supplied-reference | IMG_3466.png | assets/catalog/studio/fragrance-a103.webp | 
+A104 | Parfums de Marly Pegasus Eau de Parfum | 75 mL | $290.00 | supplied-reference | IMG_3466.png | assets/catalog/studio/fragrance-a104.webp | 
+A105 | Parfums de Marly Layton Eau de Parfum | 125 mL | $400.00 | supplied-reference | IMG_3467.png | assets/catalog/studio/fragrance-a105.webp | 
+A106 | Parfums de Marly Althaïr Eau de Parfum | 125 mL | $400.00 | supplied-reference | IMG_3467.png | assets/catalog/studio/fragrance-a106.webp | 
+A107 | Ralph Lauren Polo Red Eau de Toilette | 125 mL | $116.00 | researched-retail | https://www.jcpenney.com/p/ralph-lauren-polo-red-eau-de-toilette/ppr5008353577?pTmplType=regular | assets/catalog/studio/fragrance-a107.webp | JCPenney listed 4.2 oz / 125 mL reference price, checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A108 | Ralph Lauren Polo Blue Eau de Toilette | 125 mL | $116.00 | researched-retail | https://www.macys.com/shop/product/polo-blue-eau-de-toilette-spray-4.2-oz.?ID=88448 | assets/catalog/studio/fragrance-a108.webp | Macy’s 4.2 oz / 125 mL retail reference checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A109 | Kayali Fleur Majesty Rose Royale 31 Eau de Parfum | 100 mL | $150.00 | supplied-reference | IMG_3469.png | assets/catalog/studio/fragrance-a109.webp | 
+A110 | Kayali Yum Pistachio Gelato 33 Eau de Parfum | 50 mL | $105.00 | supplied-reference | IMG_3469.png | assets/catalog/studio/fragrance-a110.webp | 
+A111 | Kayali Vanilla Candy Rock Sugar 42 Eau de Parfum | 100 mL | $150.00 | supplied-reference | IMG_3470.png | assets/catalog/studio/fragrance-a111.webp | 
+A112 | Dior Addict Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3471.png | assets/catalog/studio/fragrance-a112.webp | 
+A117 | Baby Dior Bonne Étoile Scented Water | 100 mL | $250.00 | supplied-reference | IMG_3471.png | assets/catalog/studio/fragrance-a117.webp | 
+A118 | Dior Miss Dior Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3472.png | assets/catalog/studio/fragrance-a118.webp | 
+A119 | Dior Miss Dior Blooming Bouquet — Size Unconfirmed | Size to confirm (priced reference: 100 mL) | $155.00 | researched-reference | https://www.macys.com/shop/product/dior-miss-dior-blooming-bouquet-eau-de-toilette-spray-3.4-oz.?ID=1251268 | assets/catalog/studio/fragrance-a119.webp | Macy’s 100 mL / 3.4 oz EDT reference $155 checked December 12, 2026. Original catalog caption did not confirm the exact edition or capacity; use this as a provisional reference only. No bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A120 | Dior Gris Dior — Size Unconfirmed | Size to confirm (priced reference: 100 mL) | $350.00 | researched-reference | https://www.dior.com/en_us/beauty/products/gris-dior-Y0840550.html | assets/catalog/studio/fragrance-a120.webp | The visible reference label identifies Gris Dior. Official Dior US 100 mL / 3.4 oz reference is $350. Original pictured capacity is unconfirmed. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A121 | Dior J’adore Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3473.png | assets/catalog/studio/fragrance-a121.webp | 
+A123 | Dior Four-Piece Fragrance Gift Set | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3478.png | assets/catalog/studio/fragrance-a123.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A124 | Lancôme La Vie Est Belle Eau de Parfum | 100 mL | $155.00 | supplied-estimate | IMG_3478.png | assets/catalog/studio/fragrance-a124.webp | 
+A125 | Lancôme La Vie Est Belle Rose Extraordinaire | 100 mL | $155.00 | supplied-estimate | IMG_3479.png | assets/catalog/studio/fragrance-a125.webp | 
+A127 | Jean Paul Gaultier Gaultier Divine Eau de Parfum | 100 mL | $160.00 | supplied-estimate | IMG_3479.png | assets/catalog/studio/fragrance-a127.webp | 
+A131 | Jean Paul Gaultier So Scandal! Eau de Parfum | 80 mL | $145.00 | supplied-estimate | IMG_3480.png | assets/catalog/studio/fragrance-a131.webp | 
+A132,A236 | Jean Paul Gaultier La Belle Eau de Parfum | 100 mL | $134.99 | supplied-reference | IMG_3513.png | assets/catalog/studio/fragrance-a132.webp | A132 screenshot estimated $150; later A236 supplied $134.99 for the same named 100 mL product. Combined using later amount.
+A136 | Initio Side Effect Eau de Parfum | 90 mL | $420.00 | supplied-reference | IMG_3481.png | assets/catalog/studio/fragrance-a136.webp | 
+A137 | Initio Psychedelic Love Eau de Parfum | 90 mL | $420.00 | supplied-reference | IMG_3481.png | assets/catalog/studio/fragrance-a137.webp | 
+A138 | Initio Absolute Aphrodisiac Eau de Parfum | 90 mL | $410.00 | supplied-reference | IMG_3482.png | assets/catalog/studio/fragrance-a138.webp | 
+A140 | Initio Oud for Greatness Eau de Parfum | 90 mL | $435.00 | supplied-reference | IMG_3482.png | assets/catalog/studio/fragrance-a140.webp | 
+A141 | Xerjoff Erba Pura Eau de Parfum | 100 mL | $239.95 | supplied-reference | IMG_3483.png | assets/catalog/studio/fragrance-a141.webp | 
+A144 | Xerjoff 17/17 — Edition Reference | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3483.png | assets/catalog/studio/fragrance-a144.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A145 | Xerjoff Alexandria Orientale | 50 mL | $364.92 | supplied-reference | IMG_3484.png | assets/catalog/studio/fragrance-a145.webp | 
+A146 | Xerjoff Naxos Eau de Parfum | 100 mL | $246.50 | supplied-reference | IMG_3484.png | assets/catalog/studio/fragrance-a146.webp | 
+A147 | Xerjoff Renaissance Eau de Parfum | 100 mL | $201.55 | supplied-reference | IMG_3485.png | assets/catalog/studio/fragrance-a147.webp | 
+A148 | Bvlgari Omnia Amethyste Eau de Toilette | 100 mL | $113.50 | supplied-reference | IMG_3485.png | assets/catalog/studio/fragrance-a148.webp | 
+A149 | Kilian Angels’ Share Eau de Parfum | 50 mL | $285.00 | supplied-reference | IMG_3486.png | assets/catalog/studio/fragrance-a149.webp | Blank supplied photo replaced with a retailer bottle reference: https://www.harrods.com/en-gb/p/kilian-paris-angels-share-eau-de-parfum-50ml-000000000006720504
+A150 | Kilian Love, Don’t Be Shy Eau de Parfum | 50 mL | $305.00 | researched-reference | https://www.bykilian.com/love-dont-be-shy-iconic-kilian-fragrance | assets/catalog/studio/fragrance-a150.webp | Official US fragrance page lists $305 for the standard fragrance. Provisional reference price for pictured 50 mL bottle; exact SKU size matching requires confirmation. No bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A151 | Valentino Donna Eau de Parfum | 100 mL | $150.00 | supplied-estimate | IMG_3488.png | assets/catalog/studio/fragrance-a151.webp | 
+A152 | Valentino Donna Born in Roma Coral Fantasy | 100 mL | $165.00 | supplied-estimate | IMG_3488.png | assets/catalog/studio/fragrance-a152.webp | 
+A160 | Valentino Donna Born in Roma Intense | 100 mL | $180.00 | supplied-estimate | IMG_3489.png | assets/catalog/studio/fragrance-a160.webp | 
+A161,A247 | Valentino Donna Born in Roma Eau de Parfum | 100 mL | $180.00 | supplied-reference | IMG_3514.png | assets/catalog/studio/fragrance-a161.webp | A161 screenshot estimated $165; later A247 screenshot supplied $180. Combined same named 100 mL product using later amount; variant review pending.
+A162 | Valentino Donna Born in Roma Green Stravaganza | 100 mL | $165.00 | supplied-estimate | IMG_3490.png | assets/catalog/studio/fragrance-a162.webp | 
+A163 | Valentino Donna Born in Roma Ivory | 100 mL | $198.00 | researched-retail | https://www.valentino-beauty.us/fragrances/fragrances-women/born-in-roma-donna-rendez-vous-ivory-eau-de-parfum-MPL024692.html | assets/catalog/studio/fragrance-a163.webp | Official Valentino US 100 mL reference checked December 12, 2026. No bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A164 | Valentino Donna Born in Roma Purple Melancholia | 100 mL | $180.00 | supplied-reference | IMG_3492.png | assets/catalog/studio/fragrance-a164.webp | 
+A167 | Prada Paradoxe Intense Eau de Parfum | 90 mL | $190.00 | supplied-reference | IMG_3493.png | assets/catalog/studio/fragrance-a167.webp | 
+A170 | Giorgio Armani Sì Passione Eau de Parfum | 100 mL | $160.00 | supplied-estimate | IMG_3493.png | assets/catalog/studio/fragrance-a170.webp | 
+A171 | Carolina Herrera Good Girl Dazzling Garden | Size to confirm (priced reference: 80 mL) | $124.90 | researched-reference | https://beautyhouse.com/products/carolina-herrera-good-girl-dazzling-garden-eau-de-parfum-for-women?variant=43463335870645 | assets/catalog/studio/fragrance-a171.webp | Retailer boxed spray 80 mL reference checked December 12, 2026; discontinued/out of stock listing. Pictured size is unconfirmed; tester price is not used. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A172 | Carolina Herrera Good Girl White Edition | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3494.png | assets/catalog/studio/fragrance-a172.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A173 | Carolina Herrera Good Girl Blush Eau de Parfum | 80 mL | $165.00 | supplied-estimate | IMG_3494.png | assets/catalog/studio/fragrance-a173.webp | 
+A174 | Carolina Herrera Very Good Girl Elixir | 80 mL | $180.00 | supplied-estimate | IMG_3494.png | assets/catalog/studio/fragrance-a174.webp | 
+A175 | Carolina Herrera Good Girl Eau de Parfum | 80 mL | $150.00 | supplied-estimate | IMG_3495.png | assets/catalog/studio/fragrance-a175.webp | 
+A176 | Mancera Xplicit Vanilla Eau de Parfum | 120 mL | $200.00 | researched-retail | https://manceraparfums.us/products/xplicit-vanilla?variant=49970083234087 | assets/catalog/studio/fragrance-a176.webp | Official manufacturer price for 120 mL checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A177 | Mancera Instant Crush Eau de Parfum | 120 mL | $200.00 | researched-retail | https://manceraparfums.us/products/instant-crush?variant=44214100754727 | assets/catalog/studio/fragrance-a177.webp | Official manufacturer price for 120 mL checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A178 | Ex Nihilo Fragrance Reference — A178 | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3496.png | assets/catalog/studio/fragrance-a178.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A183 | Maison Crivelli Hibiscus Mahajád Extrait de Parfum | 50 mL | $325.00 | supplied-reference | IMG_3498.png | assets/catalog/studio/fragrance-a183.webp | 
+A184 | Maison Crivelli Tubéreuse Astrale Extrait de Parfum | 50 mL | $325.00 | supplied-reference | IMG_3498.png | assets/catalog/studio/fragrance-a184.webp | 
+A185 | Dior Hypnotic Poison Eau de Toilette | 100 mL | $155.00 | supplied-reference | IMG_3498.png | assets/catalog/studio/fragrance-a185.webp | 
+A186 | Mugler Angel Eau Croisière | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | https://www.mugler.com/discontinued-products/angel-eau-croisiere/M020604166.html | assets/catalog/studio/fragrance-a186.webp | Manufacturer confirms Eau Croisière is discontinued. Current 2019 resale listings cannot be assumed to match the supplied multi-color edition; edition, capacity and quote remain unconfirmed. Research checked December 12, 2026; no matching quote confirmed. Exact size, edition, set contents or matching price needs confirmation.
+A187 | Mugler Angel Eau de Parfum | 50 mL | $150.00 | supplied-estimate | IMG_3499.png | assets/catalog/studio/fragrance-a187.webp | 
+A188 | Xerjoff Casamorati Dolce Amalfi | 100 mL | $305.00 | supplied-estimate | IMG_3499.png | assets/catalog/studio/fragrance-a188.webp | 
+A189 | Lattafa Yara Eau de Parfum | 100 mL | $35.00 | midpoint | IMG_3500.png | assets/catalog/studio/fragrance-a189.webp | Supplied 100 mL price range $25–$45. Low option $25; provisional midpoint $35.
+A190 | Bond No. 9 Madison Avenue Eau de Parfum | 100 mL | $450.00 | supplied-estimate | IMG_3500.png | assets/catalog/studio/fragrance-a190.webp | 
+A191 | Bond No. 9 New York Musk Eau de Parfum | 100 mL | $440.00 | supplied-reference | IMG_3523.png | assets/catalog/studio/fragrance-a191.webp | 
+A192 | Bond No. 9 Beekman Place Eau de Parfum | 100 mL | $440.00 | supplied-reference | IMG_3501.png | assets/catalog/studio/fragrance-a192.webp | 
+A193 | Bond No. 9 New York Nights Eau de Parfum | 100 mL | $480.00 | supplied-reference | IMG_3501.png | assets/catalog/studio/fragrance-a193.webp | 
+A194 | Bond No. 9 Sutton Place Eau de Parfum | 100 mL | $450.00 | supplied-estimate | IMG_3501.png | assets/catalog/studio/fragrance-a194.webp | 
+A195 | Bond No. 9 Bleecker Street Eau de Parfum | 100 mL | $470.00 | supplied-estimate | IMG_3502.png | assets/catalog/studio/fragrance-a195.webp | 
+A196 | Bond No. 9 The Scent of Peace Eau de Parfum | 100 mL | $450.00 | supplied-estimate | IMG_3502.png | assets/catalog/studio/fragrance-a196.webp | 
+A197 | Bond No. 9 TriBeCa Eau de Parfum | 100 mL | $450.00 | supplied-estimate | IMG_3502.png | assets/catalog/studio/fragrance-a197.webp | 
+A198 | Le Labo Santal 33 Eau de Parfum | 100 mL | $348.00 | supplied-reference | IMG_3503.png | assets/catalog/studio/fragrance-a198.webp | 
+A199 | Byredo Mojave Ghost Eau de Parfum | 100 mL | $330.00 | supplied-reference | IMG_3503.png | assets/catalog/studio/fragrance-a199.webp | 
+A200 | Byredo Rose of No Man’s Land Eau de Parfum | 100 mL | $330.00 | supplied-estimate | IMG_3503.png | assets/catalog/studio/fragrance-a200.webp | 
+A201 | Maison Margiela Replica — A201 Reference | 100 mL | $170.00 | supplied-reference | IMG_3504.png | assets/catalog/studio/fragrance-a201.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A202 | Maison Margiela Replica — A202 Reference | 100 mL | $170.00 | supplied-reference | IMG_3504.png | assets/catalog/studio/fragrance-a202.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A204 | Giardini di Toscana Colonia Nobile Eau de Parfum | 100 mL | $157.19 | supplied-reference | IMG_3504.png | assets/catalog/studio/fragrance-a204.webp | 
+A205 | Dolce & Gabbana Light Blue — Concentration Unconfirmed | Size to confirm | $130.00 | supplied-estimate | IMG_3505.png | assets/catalog/studio/fragrance-a205.webp | 
+A211 | Rabanne Pure XS for Her Eau de Parfum | 80 mL | $73.52 | supplied-reference | IMG_3508.png | assets/catalog/studio/fragrance-a211.webp | 
+A216 | Moschino Toy 2 Eau de Parfum | 100 mL | $96.00 | supplied-reference | IMG_3508.png | assets/catalog/studio/fragrance-a216.webp | 
+A220 | Hermès Un Jardin sur le Nil Eau de Toilette | 100 mL | $170.00 | researched-retail | https://nmo-ui-to-product-v1-prod.neimanmarcuscloud.com/p/hermes-un-jardin-sur-le-nil-eau-de-toilette-spray-3-3-oz-prod123030086 | assets/catalog/studio/fragrance-a220.webp | Neiman Marcus listed 3.3 oz / 100 mL reference price, checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A222 | Mugler Alien Eau de Parfum | 90 mL | $175.00 | supplied-reference | IMG_3509.png | assets/catalog/studio/fragrance-a222.webp | 
+A223 | Billie Eilish Eilish Eau de Parfum | 100 mL | $54.95 | supplied-reference | IMG_3509.png | assets/catalog/studio/fragrance-a223.webp | 
+A224 | Unknown Brand Candy Noir — Reference | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3509.png | assets/catalog/studio/fragrance-a224.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A225 | Ariana Grande Cloud Eau de Parfum | 100 mL | $70.00 | supplied-estimate | IMG_3510.png | assets/catalog/studio/fragrance-a225.webp | 
+A227 | Chanel Six-Piece Fragrance Set | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3510.png | assets/catalog/studio/fragrance-a227.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A228 | Prada Four-Piece Mini Fragrance Set | Size to confirm | $85.00 | supplied-reference | IMG_3510.png | assets/catalog/studio/fragrance-a228.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A235 | Rabanne Fame Eau de Parfum | 50 mL | $130.00 | supplied-reference | IMG_3513.png | assets/catalog/studio/fragrance-a235.webp | 
+A237 | Jean Paul Gaultier La Belle Paradise Garden Eau de Parfum | 100 mL | $166.00 | supplied-reference | IMG_3513.png | assets/catalog/studio/fragrance-a237.webp | 
+A241 | Rabanne Fame — Edition Reference | 80 mL | PRICE ON REQUEST | Unmatched / price missing | IMG_3514.png | assets/catalog/studio/fragrance-a241.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A246 | Carolina Herrera Good Girl — Special Edition Reference | 80 mL | PRICE ON REQUEST | Unmatched / price missing | IMG_3514.png | assets/catalog/studio/fragrance-a246.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A249 | Dolce & Gabbana Devotion Eau de Parfum | 100 mL | $185.00 | supplied-reference | IMG_3515.png | assets/catalog/studio/fragrance-a249.webp | 
+A252 | Rabanne Million Gold for Her Eau de Parfum | 90 mL | $177.00 | supplied-reference | IMG_3515.png | assets/catalog/studio/fragrance-a252.webp | 
+A254 | Jean Paul Gaultier La Belle Fleur Terrible Eau de Parfum | 100 mL | $124.00 | researched-retail | https://www.jeanpaulgaultier.com/us/en_US/p/range-la-belle/la-belle-fleur-terrible-eau-de-parfum-legere-000000000065199806 | assets/catalog/studio/fragrance-a254.webp | Official Jean Paul Gaultier US price for 100 mL / 3.4 oz, checked December 12, 2026. Manufacturer listing is out of stock; supplier stock and edition still need confirmation. No bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A243 | Yves Saint Laurent Libre Le Parfum | 90 mL | $205.00 | supplied-estimate | IMG_3523.png | assets/catalog/studio/fragrance-a243.webp | 
+A256 | Louis Vuitton Rain Tea | 100 mL | PRICE ON REQUEST | Unmatched / price missing | IMG_3518.png | assets/catalog/studio/fragrance-a256.webp | Supplied Rain Tea is a China-market label. US Tea Storm references use another regional name; no imported Rain Tea selling price has been assumed. Exact size, edition, set contents or matching price needs confirmation.
+A257 | Louis Vuitton Moon Tale | Size to confirm | $360.00 | supplied-estimate | IMG_3518.png | assets/catalog/studio/fragrance-a257.webp | Supplied price is From $360; used as a provisional starting amount. Size requires confirmation.
+A258 | Louis Vuitton Ink Mark | Size to confirm | $360.00 | supplied-reference | IMG_3518.png | assets/catalog/studio/fragrance-a258.webp | 
+A260 | Kayali 81 — Fragrance Reference | Size to confirm | PRICE ON REQUEST | Unmatched / price missing | IMG_3519.png | assets/catalog/studio/fragrance-a260.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied. Exact size, edition, set contents or matching price needs confirmation.
+A262 | Jimmy Choo I Want Choo Forever — Reference | Size to confirm | $130.00 | supplied-estimate | IMG_3519.png | assets/catalog/studio/fragrance-a262.webp | 
+A263 | Jimmy Choo Fragrance Reference — A263 | Size to confirm | $125.00 | supplied-estimate | IMG_3520.png | assets/catalog/studio/fragrance-a263.webp | Reference amount only; exact edition, concentration, size or gift-set contents still need matching. No bulk discount supplied.
+A264 | Bond No. 9 Greenwich Village Eau de Parfum | 100 mL | $470.00 | supplied-estimate | IMG_3520.png | assets/catalog/studio/fragrance-a264.webp | 
+A265 | Louis Vuitton Attrape-Rêves Eau de Parfum | 100 mL | $360.00 | researched-retail | https://us.louisvuitton.com/eng-us/products/attrape-reves-nvprod7330061v/LP0479 | assets/catalog/studio/fragrance-a265.webp | Official Louis Vuitton US 100 mL SKU LP0479 checked December 12, 2026. Provisional website price; no bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+A266 | Kilian Black Phantom Memento Mori Eau de Parfum | 50 mL | $305.00 | researched-reference | https://www.bykilian.com/black-phantom-iconic-kilian-fragrance | assets/catalog/studio/fragrance-a266.webp | Official US fragrance page lists $305 for the standard fragrance. Provisional reference price for pictured 50 mL bottle; exact SKU size matching requires confirmation. No bulk discount supplied. Research checked December 12, 2026; reference retail amount.
+
+RANGE OPTIONS FOR CLIENT SELECTION
+A62 Tom Ford Bitter Peach: low $265.00; midpoint $335.00; supplied range $265–$405 (size-dependent, 50 mL reference needs matching).
+A189 Lattafa Yara 100 mL: low $25.00; midpoint $35.00; supplied range $25–$45.
+
+ALL SUPPLIED SCREENSHOTS
+Filename | Source number | Linked entries
+IMG_3435.png | 122 | A4; A5
+IMG_3436.png | 123 | A15; A16
+IMG_3440.png | 124 | A28,A261
+IMG_3441.png | 125 | A30; A32
+IMG_3442.png | 126 | A33; A35
+IMG_3443.png | 127 | A43
+IMG_3444.png | 128 | A52; A53
+IMG_3445.png | 129 | A52; A53; A54; A55
+IMG_3446.png | 130 | A54; A55; A56; A57
+IMG_3447.png | 131 | A56; A57; A58; A59
+IMG_3448.png | 132 | A58; A59; A60; A62
+IMG_3449.png | 133 | A60; A62; A63
+IMG_3450.png | 134 | A64; A65
+IMG_3451.png | 135 | A66; A67
+IMG_3452.png | 136 | A66; A67; A68
+IMG_3454.png | 137 | A72; A76
+IMG_3455.png | 138 | A77; A78
+IMG_3456.png | 139 | A77; A78
+IMG_3457.png | 140 | A84
+IMG_3458.png | 141 | A88; A89
+IMG_3459.png | 142 | A90; A91
+IMG_3460.png | 143 | A92; A93
+IMG_3462.png | 144 | A95; A96
+IMG_3463.png | 145 | A95; A96; A97; A98
+IMG_3464.png | 146 | A99; A100
+IMG_3465.png | 147 | A99; A100; A101; A102
+IMG_3466.png | 148 | A103; A104
+IMG_3467.png | 149 | A105; A106
+IMG_3468.png | 150 | A107; A108
+IMG_3469.png | 151 | A109; A110
+IMG_3470.png | 152 | A111
+IMG_3471.png | 153 | A112; A117
+IMG_3472.png | 154 | A118; A119
+IMG_3473.png | 155 | A120; A121
+IMG_3478.png | 156 | A123; A124; A150
+IMG_3479.png | 157 | A125; A127
+IMG_3480.png | 158 | A131; A132,A236
+IMG_3481.png | 159 | A136; A137
+IMG_3482.png | 160 | A138; A140
+IMG_3483.png | 161 | A141; A144
+IMG_3484.png | 162 | A145; A146
+IMG_3485.png | 163 | A147; A148
+IMG_3486.png | 164 | A149; A150
+IMG_3488.png | 165 | A151; A152
+IMG_3489.png | 166 | A160; A161,A247
+IMG_3490.png | 167 | A162; A163
+IMG_3491.png | 168 | A164
+IMG_3492.png | 169 | A163; A164; A167
+IMG_3493.png | 170 | A167; A170; A171
+IMG_3494.png | 171 | A172; A173; A174
+IMG_3495.png | 172 | A175; A176; A177
+IMG_3496.png | 173 | A151; A152; A160; A162; A178
+IMG_3498.png | 174 | A183; A184; A185
+IMG_3499.png | 175 | A186; A187; A188
+IMG_3500.png | 176 | A189; A190; A191
+IMG_3501.png | 177 | A192; A193; A194
+IMG_3502.png | 178 | A195; A196; A197
+IMG_3503.png | 179 | A198; A199; A200
+IMG_3504.png | 180 | A201; A202; A204
+IMG_3505.png | 181 | A205
+IMG_3508.png | 182 | A211; A216; A220
+IMG_3509.png | 183 | A222; A223; A224
+IMG_3510.png | 184 | A225; A227; A228
+IMG_3513.png | 185 | A132,A236; A235; A237
+IMG_3514.png | 186 | A161,A247; A241; A246
+IMG_3515.png | 187 | A249; A252; A254
+IMG_3517.png | 188 | A254; A243; A256
+IMG_3518.png | 189 | A256; A257; A258
+IMG_3519.png | 190 | A28,A261; A260; A262
+IMG_3520.png | 191 | A263; A264; A265
+IMG_3521.png | 192 | A265; A266
+IMG_3523.png | 193 | A191; A201; A202; A243
+IMG_3524.png | 194 | A201; A202; A266
+
+REFERENCES MENTIONED WITHOUT A COMPLETE PRODUCT IMAGE
+A1 Baccarat four-piece gift set and A6 MFK OUD are mentioned in text only; no usable set/bottle image, exact configuration or price was supplied.
+A79 YSL four-piece gift set is mentioned in text without a usable complete image or confirmed contents.
+A232 is mentioned only as a possible duplicate of A243 Libre Le Parfum; it is retained as a note, not invented as another product.
+Exclusion lists mention other A-numbers without images. These have not been fabricated as products.
+A266 screenshot $345 price belongs to a 50 mL + 7.5 mL travel gift set, not the pictured single bottle.
+
+COUNTS
+Entries: 143
+With prices: 131
+Awaiting prices: 12
+Supplied screenshots accounted for: 73

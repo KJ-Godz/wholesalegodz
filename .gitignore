@@ -29,3 +29,6 @@ brand/demo-product-prompts.txt
 motion/
 dist/assets/dispatch-legacy-poster.jpg
 *.log
+
+# Machine-local image generation import journal
+catalog/fragrance-generation-journal.jsonl
